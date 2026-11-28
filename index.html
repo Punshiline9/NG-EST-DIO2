@@ -1,0 +1,745 @@
+
+<!DOCTYPE html>
+<html lang="pt">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Pacheco Gonçalves | NG Studio - Soluções criativas, tecnológicas e digitais.">
+
+    <title>Pacheco Gonçalves | NG Studio</title>
+
+    <!-- FONTES -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- ÍCONES -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- ESTILOS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+</head>
+
+<body>
+
+    <!-- =====================================
+         CABEÇALHO
+    ====================================== -->
+
+    <header class="header">
+
+        <div class="logo">
+
+            <img
+                src="assets/logos/logo.png"
+                alt="Logótipo NG Studio"
+                class="logo-img"
+                data-ng-brand-logo
+                onerror="this.style.display='none'">
+
+            <div class="logo-text">
+
+                <span class="highlight-brand" data-ng-brand-name>
+                    NG Studio
+                </span>
+
+            </div>
+
+        </div>
+
+
+        <!-- MENU MOBILE -->
+
+        <div class="menu-toggle" id="mobile-menu">
+            <i class="fas fa-bars"></i>
+        </div>
+
+
+        <!-- NAVEGAÇÃO -->
+
+        <nav class="navbar">
+
+            <ul class="nav-links" id="nav-links">
+
+                <li>
+                    <a href="index.html" class="active">
+                        <i class="fas fa-home"></i>
+                        Início
+                    </a>
+                </li>
+
+                <li>
+                    <a href="sobre.html">Sobre Mim</a>
+                </li>
+
+                <li>
+                    <a href="servicos.html">Serviços</a>
+                </li>
+
+                <li>
+                    <a href="portfolio.html">Portfólio</a>
+                </li>
+
+                <li>
+                    <a href="competencias.html">Competências</a>
+                </li>
+
+                <li>
+                    <a href="contacto.html">Contacto</a>
+                </li>
+
+            </ul>
+
+        </nav>
+
+
+        <!-- REDES SOCIAIS -->
+
+        <div class="header-social">
+
+            <a href="#"
+               id="theme-toggle"
+               title="Alternar Modo"
+               style="border:none;width:auto;font-size:1.3rem;margin-right:10px;">
+
+                <i class="fas fa-moon"></i>
+
+            </a>
+
+            <a href="#" aria-label="LinkedIn">
+                <i class="fab fa-linkedin-in"></i>
+            </a>
+
+            <a href="#" aria-label="YouTube">
+                <i class="fab fa-youtube"></i>
+            </a>
+
+            <a href="#" aria-label="GitHub">
+                <i class="fab fa-github"></i>
+            </a>
+
+        </div>
+
+    </header>
+
+
+    <!-- =====================================
+         SECÇÃO PRINCIPAL / HERO
+    ====================================== -->
+
+    <section class="hero">
+
+        <div class="hero-container">
+
+            <!-- FOTOGRAFIA DO PERFIL -->
+
+            <div class="hero-image">
+
+                <img
+                    src="assets/portraits/sua-foto.png"
+                    alt="Pacheco Gonçalves"
+                    data-ng-profile-image>
+
+            </div>
+
+
+            <!-- APRESENTAÇÃO -->
+
+            <div class="hero-content">
+
+                <span class="hero-subtitle-top">
+                    Olá, eu sou
+                </span>
+
+
+                <h1 class="hero-title">
+
+                    <span class="highlight-name" data-ng-profile-name>
+                        Pacheco Gonçalves
+                    </span>
+
+                </h1>
+
+
+                <div class="hero-role">
+                    Digital Creator & Freelancer
+                </div>
+
+
+                <!-- TEXTO CONTROLADO PELO PAINEL -->
+
+                <p class="hero-desc">
+
+                    Excelência em cada
+                    <strong style="color:var(--gold);">
+                        detalhe
+                    </strong>.
+
+                    <br>
+
+                    Confiança em cada
+                    <strong style="color:var(--gold);">
+                        solução
+                    </strong>.
+
+                </p>
+
+
+                <!-- WHATSAPP -->
+
+                <a
+                    href="https://wa.me/2399944660"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn-whatsapp-hero">
+
+                    <i class="fab fa-whatsapp"></i>
+
+                    Fale comigo no WhatsApp
+
+                    <i
+                        class="fas fa-arrow-right"
+                        style="font-size:1rem;margin-left:5px;">
+                    </i>
+
+                </a>
+
+
+                <!-- FRASE DECORATIVA -->
+
+                <div class="script-float">
+
+                    Vamos
+                    <br>
+                    realizar as tuas
+                    <br>
+                    ideias juntos!
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- ONDA -->
+
+        <div class="wave-divider">
+
+            <svg
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 1200 120"
+                preserveAspectRatio="none">
+
+                <path
+                    d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V120H0V95.8C59.71,118.08,130.83,123.54,194.64,110.3,238.23,101.39,280.32,83,321.39,56.44Z"
+                    class="wave-fill-cream">
+                </path>
+
+            </svg>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================
+         SERVIÇOS
+    ====================================== -->
+
+    <section class="services-section">
+
+        <h2 class="section-title">
+            Os Meus Serviços
+        </h2>
+
+        <div class="title-line"></div>
+
+
+        <!--
+          Os cartões iniciais permanecem como conteúdo
+          de apresentação. Quando existirem serviços
+          guardados no painel, o main.js irá substituí-los.
+        -->
+
+        <div class="services-grid">
+
+            <!-- SERVIÇO 1 -->
+
+            <div class="service-card">
+
+                <div class="service-img-wrapper">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1626785770628-61a3b1e0248d?q=80&w=600&auto=format&fit=crop"
+                        alt="Edição de Imagem">
+
+                    <div class="service-icon">
+                        <i class="fas fa-image"></i>
+                    </div>
+
+                </div>
+
+                <div class="service-content">
+
+                    <h3>Edição de Imagem</h3>
+
+                    <p>
+                        Transforme as suas fotos com qualidade profissional.
+                    </p>
+
+                    <a href="servicos.html" class="btn-card">
+                        Ver mais
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- SERVIÇO 2 -->
+
+            <div class="service-card">
+
+                <div class="service-img-wrapper">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?q=80&w=600&auto=format&fit=crop"
+                        alt="Edição de Vídeo">
+
+                    <div class="service-icon">
+                        <i class="fas fa-play"></i>
+                    </div>
+
+                </div>
+
+                <div class="service-content">
+
+                    <h3>Edição de Vídeo</h3>
+
+                    <p>
+                        Crie vídeos incríveis com um toque profissional.
+                    </p>
+
+                    <a href="servicos.html" class="btn-card">
+                        Ver mais
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- SERVIÇO 3 -->
+
+            <div class="service-card">
+
+                <div class="service-img-wrapper">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=600&auto=format&fit=crop"
+                        alt="Excel e Planilhas">
+
+                    <div class="service-icon">
+                        <i class="fas fa-file-excel"></i>
+                    </div>
+
+                </div>
+
+                <div class="service-content">
+
+                    <h3>Excel e Planilhas</h3>
+
+                    <p>
+                        Organize, analise e faça mais com Excel.
+                    </p>
+
+                    <a href="servicos.html" class="btn-card">
+                        Ver mais
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- SERVIÇO 4 -->
+
+            <div class="service-card">
+
+                <div class="service-img-wrapper">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1586281380349-632531db7ed4?q=80&w=600&auto=format&fit=crop"
+                        alt="Word e Documentos">
+
+                    <div class="service-icon">
+                        <i class="fas fa-file-word"></i>
+                    </div>
+
+                </div>
+
+                <div class="service-content">
+
+                    <h3>Word e Documentos</h3>
+
+                    <p>
+                        Crie e edite documentos com facilidade.
+                    </p>
+
+                    <a href="servicos.html" class="btn-card">
+                        Ver mais
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- SERVIÇO 5 -->
+
+            <div class="service-card">
+
+                <div class="service-img-wrapper">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=600&auto=format&fit=crop"
+                        alt="Criação de Páginas Web">
+
+                    <div class="service-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+
+                </div>
+
+                <div class="service-content">
+
+                    <h3>Criação de Páginas Web</h3>
+
+                    <p>
+                        Desenvolva sites modernos e responsivos.
+                    </p>
+
+                    <a href="servicos.html" class="btn-card">
+                        Ver mais
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- SERVIÇO 6 -->
+
+            <div class="service-card">
+
+                <div class="service-img-wrapper">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?q=80&w=600&auto=format&fit=crop"
+                        alt="Portfólios Profissionais">
+
+                    <div class="service-icon">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+
+                </div>
+
+                <div class="service-content">
+
+                    <h3>Portfólios Profissionais</h3>
+
+                    <p>
+                        Mostre o seu talento com um portfólio incrível.
+                    </p>
+
+                    <a href="servicos.html" class="btn-card">
+                        Ver mais
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================
+         SOBRE MIM E PORTFÓLIO
+    ====================================== -->
+
+    <section class="about-portfolio-section">
+
+
+        <!-- SOBRE MIM -->
+
+        <div class="about-block">
+
+            <div class="about-text">
+
+                <h2>
+                    <i class="fas fa-user"></i>
+                    Sobre Mim
+                </h2>
+
+                <p data-ng-essencia>
+
+                    Sou um profissional versátil, com experiência em
+                    design, edição e soluções digitais. O meu objetivo
+                    é ajudar pessoas e empresas a crescerem no mundo
+                    digital, entregando trabalhos organizados, claros
+                    e dentro do prazo combinado.
+
+                </p>
+
+                <a
+                    href="sobre.html"
+                    class="btn-outline-gold">
+
+                    Saber mais sobre mim
+                    <i class="fas fa-arrow-right"></i>
+
+                </a>
+
+            </div>
+
+
+            <!-- IMAGEM DA PÁGINA INICIAL EDITÁVEL -->
+
+            <div class="about-img">
+
+                <img
+                    src="https://images.unsplash.com/photo-1499951360447-b19be8fe80f5?q=80&w=600&auto=format&fit=crop"
+                    alt="Espaço de trabalho"
+                    data-ng-home-image>
+
+            </div>
+
+        </div>
+
+
+        <!-- PORTFÓLIO -->
+
+        <div class="portfolio-block">
+
+            <h2>
+                <i class="fas fa-star"></i>
+                O Meu Portfólio
+            </h2>
+
+            <span class="subtitle">
+                Alguns dos meus trabalhos
+            </span>
+
+
+            <!-- O PAINEL IRÁ ATUALIZAR ESTA GRELHA -->
+
+            <div class="portfolio-grid">
+
+                <img
+                    src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=400&auto=format&fit=crop"
+                    alt="Trabalho 1">
+
+                <img
+                    src="https://images.unsplash.com/photo-1626785770628-61a3b1e0248d?q=80&w=400&auto=format&fit=crop"
+                    alt="Trabalho 2">
+
+                <img
+                    src="https://images.unsplash.com/photo-1561070791-2526d30994b5?q=80&w=400&auto=format&fit=crop"
+                    alt="Trabalho 3">
+
+                <img
+                    src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?q=80&w=400&auto=format&fit=crop"
+                    alt="Trabalho 4">
+
+            </div>
+
+
+            <a href="portfolio.html" class="btn-outline-gold">
+
+                Ver mais trabalhos
+                <i class="fas fa-arrow-right"></i>
+
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================
+         COMENTÁRIOS DOS CLIENTES
+    ====================================== -->
+
+    <section class="testimonials-section">
+
+        <h2 class="section-title">
+
+            <i class="fas fa-star" style="color:var(--gold);"></i>
+
+            Comentários dos Clientes
+
+        </h2>
+
+        <div class="title-line"></div>
+
+
+        <div class="testimonials-grid">
+
+
+            <div class="testimonial-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=150&auto=format&fit=crop"
+                    alt="Maria Santos">
+
+                <div class="stars">
+                    ★★★★★
+                </div>
+
+                <p>
+                    "Excelente trabalho! Recomendo!"
+                </p>
+
+                <span class="client-name">
+                    — Maria Santos
+                </span>
+
+            </div>
+
+
+            <div class="testimonial-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=150&auto=format&fit=crop"
+                    alt="João Pereira">
+
+                <div class="stars">
+                    ★★★★★
+                </div>
+
+                <p>
+                    "Muito profissional e atencioso."
+                </p>
+
+                <span class="client-name">
+                    — João Pereira
+                </span>
+
+            </div>
+
+
+            <div class="testimonial-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?q=80&w=150&auto=format&fit=crop"
+                    alt="Ana Costa">
+
+                <div class="stars">
+                    ★★★★★
+                </div>
+
+                <p>
+                    "Superou as minhas expectativas!"
+                </p>
+
+                <span class="client-name">
+                    — Ana Costa
+                </span>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================
+         RODAPÉ
+    ====================================== -->
+
+    <footer class="footer">
+
+        <div class="footer-content">
+
+
+            <div class="footer-icons">
+
+                <div class="f-icon">
+                    <i class="fas fa-gem"></i>
+                    Qualidade
+                </div>
+
+                <div class="f-icon">
+                    <i class="fas fa-handshake"></i>
+                    Criatividade
+                </div>
+
+                <div class="f-icon">
+                    <i class="fas fa-check-circle"></i>
+                    Compromisso
+                </div>
+
+            </div>
+
+
+            <div class="footer-text">
+
+                <span
+                    class="highlight-name"
+                    style="font-size:1.8rem;"
+                    data-ng-profile-name>
+
+                    Pacheco Gonçalves
+
+                </span>
+
+                <span data-ng-profile-footer>
+                    — Transformando ideias em realidade!
+                </span>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- =====================================
+         WHATSAPP FLUTUANTE
+    ====================================== -->
+
+    <a
+        href="https://wa.me/2399944660"
+        class="whatsapp-float"
+        target="_blank"
+        rel="noopener noreferrer">
+
+        <i class="fab fa-whatsapp"></i>
+
+        <span>Falar no WhatsApp</span>
+
+    </a>
+
+
+    <!-- =====================================
+         JAVASCRIPT
+    ====================================== -->
+
+    <script src="js/main.js"></script>
+
+</body>
+</html>

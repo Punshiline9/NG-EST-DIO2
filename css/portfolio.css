@@ -1,0 +1,1665 @@
+
+/* =====================================================
+   NG STUDIO — PORTFÓLIO PREMIUM
+   Identidade: Castanho | Dourado | Creme | Neon
+===================================================== */
+
+.portfolio-page {
+    --pf-dark: #180900;
+    --pf-brown: #321506;
+    --pf-gold: #d4af37;
+    --pf-light: #f3d98b;
+    --pf-cream: #fff3df;
+    --pf-text: #382313;
+    --pf-muted: #887866;
+
+    overflow-x: hidden;
+    background: var(--pf-cream);
+}
+
+.portfolio-page *,
+.portfolio-page *::before,
+.portfolio-page *::after {
+    box-sizing: border-box;
+}
+
+.portfolio-page button,
+.portfolio-page input {
+    font-family: inherit;
+}
+
+.portfolio-page a {
+    text-decoration: none;
+}
+
+.portfolio-page [hidden] {
+    display: none !important;
+}
+
+
+/* =====================================================
+   1. HERO
+===================================================== */
+
+.portfolio-hero {
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    min-height: 420px;
+    padding: 90px 20px 75px;
+
+    overflow: hidden;
+
+    color: #fff;
+    text-align: center;
+
+    background:
+        radial-gradient(circle at 50% 100%,
+            rgba(212,175,55,.23),
+            transparent 42%),
+        linear-gradient(120deg,
+            #100600,
+            #391806,
+            #170800);
+}
+
+.portfolio-hero::before {
+    content: "";
+
+    position: absolute;
+    inset: 0;
+
+    background-image:
+        linear-gradient(rgba(212,175,55,.035) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(212,175,55,.035) 1px, transparent 1px);
+
+    background-size: 45px 45px;
+
+    pointer-events: none;
+}
+
+.portfolio-hero-content {
+    position: relative;
+    z-index: 2;
+
+    width: 100%;
+    max-width: 850px;
+}
+
+.portfolio-eyebrow,
+.portfolio-section-label {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+
+    color: var(--pf-gold);
+
+    font-size: .76rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.portfolio-eyebrow {
+    padding: 9px 17px;
+
+    border: 1px solid rgba(212,175,55,.4);
+    border-radius: 30px;
+
+    background: rgba(212,175,55,.09);
+}
+
+.portfolio-hero h1 {
+    margin: 25px 0 18px;
+
+    color: #fff;
+
+    font-family: var(--font-title, 'Playfair Display', serif);
+    font-size: clamp(2.5rem, 5vw, 4.4rem);
+    line-height: 1.18;
+}
+
+.portfolio-hero h1 span {
+    color: var(--pf-gold);
+
+    text-shadow: 0 0 25px rgba(212,175,55,.25);
+}
+
+.portfolio-hero-content > p {
+    max-width: 670px;
+
+    margin: 0 auto 27px;
+
+    color: #e3d4c3;
+
+    font-size: .98rem;
+    line-height: 1.9;
+}
+
+.portfolio-hero-button,
+.portfolio-cta-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 12px;
+
+    min-height: 47px;
+
+    padding: 12px 25px;
+
+    border: 1px solid var(--pf-gold);
+    border-radius: 30px;
+
+    color: #241006;
+
+    background: linear-gradient(
+        100deg,
+        var(--pf-gold),
+        var(--pf-light)
+    );
+
+    font-size: .86rem;
+    font-weight: 700;
+
+    transition: .25s ease;
+}
+
+.portfolio-hero-button:hover,
+.portfolio-cta-button:hover {
+    transform: translateY(-3px);
+
+    box-shadow: 0 0 22px rgba(212,175,55,.35);
+}
+
+.portfolio-hero-decoration {
+    display: flex;
+    justify-content: center;
+
+    gap: 8px;
+
+    margin-top: 30px;
+}
+
+.portfolio-hero-decoration span {
+    width: 7px;
+    height: 7px;
+
+    border-radius: 50%;
+
+    background: var(--pf-gold);
+
+    box-shadow: 0 0 10px rgba(212,175,55,.8);
+}
+
+.portfolio-hero-decoration span:nth-child(2) {
+    opacity: .55;
+}
+
+.portfolio-hero-decoration span:nth-child(3) {
+    opacity: .25;
+}
+
+.portfolio-hero-glow {
+    position: absolute;
+
+    width: 300px;
+    height: 300px;
+
+    border-radius: 50%;
+
+    filter: blur(90px);
+
+    pointer-events: none;
+}
+
+.portfolio-glow-one {
+    top: -180px;
+    left: 5%;
+
+    background: rgba(212,175,55,.2);
+}
+
+.portfolio-glow-two {
+    right: -150px;
+    bottom: -180px;
+
+    background: rgba(212,175,55,.16);
+}
+
+.portfolio-hero-bottom {
+    position: absolute;
+    z-index: 2;
+    bottom: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 15px;
+
+    width: 100%;
+
+    padding: 14px;
+
+    border-top: 1px solid rgba(212,175,55,.2);
+
+    color: #d9c399;
+
+    font-size: .67rem;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+.portfolio-hero-line {
+    width: 35px;
+    height: 1px;
+
+    background: var(--pf-gold);
+
+    opacity: .6;
+}
+
+
+/* =====================================================
+   2. SECÇÃO PRINCIPAL
+===================================================== */
+
+.portfolio-section {
+    position: relative;
+
+    padding: 80px 5% 75px;
+
+    background:
+        radial-gradient(circle at 10% 10%,
+            rgba(212,175,55,.09),
+            transparent 30%),
+        linear-gradient(180deg,
+            #fff7e9,
+            #f8eddb);
+}
+
+.portfolio-section-heading {
+    max-width: 750px;
+
+    margin: 0 auto 38px;
+
+    text-align: center;
+}
+
+.portfolio-section-heading h2 {
+    margin: 13px 0;
+
+    color: var(--pf-dark);
+
+    font-family: var(--font-title, 'Playfair Display', serif);
+    font-size: clamp(1.9rem, 3vw, 2.7rem);
+}
+
+.portfolio-section-heading h2 strong {
+    color: #a77b27;
+}
+
+.portfolio-section-heading p {
+    margin: 0;
+
+    color: var(--pf-muted);
+
+    font-size: .91rem;
+    line-height: 1.8;
+}
+
+
+/* =====================================================
+   3. FILTROS
+===================================================== */
+
+.portfolio-filters {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+
+    gap: 9px;
+
+    margin: 0 auto 35px;
+}
+
+.portfolio-filter {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 8px;
+
+    padding: 10px 17px;
+
+    border: 1px solid rgba(167,123,39,.4);
+    border-radius: 30px;
+
+    background: rgba(255,255,255,.65);
+
+    color: #65451c;
+
+    font-size: .78rem;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: .25s ease;
+}
+
+.portfolio-filter:hover,
+.portfolio-filter.active {
+    border-color: var(--pf-gold);
+
+    background: var(--pf-dark);
+
+    color: var(--pf-light);
+
+    box-shadow: 0 0 14px rgba(212,175,55,.17);
+}
+
+.portfolio-filter:focus-visible {
+    outline: 3px solid rgba(212,175,55,.4);
+    outline-offset: 3px;
+}
+
+
+/* =====================================================
+   4. INFORMAÇÕES DO CARROSSEL
+===================================================== */
+
+.portfolio-carousel-header,
+.portfolio-carousel-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 15px;
+
+    max-width: 1350px;
+
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.portfolio-carousel-header {
+    margin-bottom: 17px;
+}
+
+.portfolio-carousel-caption {
+    display: flex;
+    align-items: center;
+
+    gap: 9px;
+
+    color: #80601e;
+
+    font-size: .72rem;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.portfolio-live-indicator {
+    width: 8px;
+    height: 8px;
+
+    border-radius: 50%;
+
+    background: #20a56b;
+
+    box-shadow: 0 0 11px rgba(32,165,107,.6);
+}
+
+.portfolio-carousel-status {
+    display: flex;
+    align-items: center;
+
+    gap: 9px;
+
+    color: #897861;
+
+    font-size: .73rem;
+}
+
+.portfolio-status-divider {
+    color: var(--pf-gold);
+}
+
+.portfolio-carousel-footer {
+    margin-top: 22px;
+}
+
+.portfolio-carousel-indicators {
+    display: flex;
+    align-items: center;
+
+    gap: 10px;
+
+    color: #92763c;
+
+    font-size: .8rem;
+    font-weight: 700;
+}
+
+.portfolio-current-position {
+    color: var(--pf-dark);
+    font-size: 1.1rem;
+}
+
+.portfolio-indicator-line {
+    width: 50px;
+    height: 2px;
+
+    background: linear-gradient(
+        90deg,
+        var(--pf-gold),
+        transparent
+    );
+}
+
+.portfolio-carousel-footer > p {
+    margin: 0;
+
+    color: #897861;
+
+    font-size: .73rem;
+}
+
+.portfolio-carousel-footer > p i {
+    margin-right: 7px;
+
+    color: #a77b27;
+}
+
+
+/* =====================================================
+   5. CARROSSEL — TRÊS PROJETOS NO COMPUTADOR
+===================================================== */
+
+.portfolio-carousel {
+    position: relative;
+
+    max-width: 1350px;
+
+    margin: 0 auto;
+}
+
+.portfolio-carousel-viewport {
+    width: 100%;
+    min-width: 0;
+
+    overflow: hidden;
+
+    padding: 12px 4px 20px;
+}
+
+.portfolio-carousel-track {
+    display: grid;
+
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    gap: 23px;
+
+    width: 100%;
+}
+
+.portfolio-carousel-track.count-2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.portfolio-carousel-track.count-1 {
+    grid-template-columns: minmax(0, 1fr);
+}
+
+
+/* =====================================================
+   6. CARTÕES FLUTUANTES NEON
+===================================================== */
+
+.portfolio-project-card {
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+
+    min-width: 0;
+    min-height: 100%;
+
+    overflow: hidden;
+
+    border: 1px solid rgba(212,175,55,.6);
+
+    border-radius: 17px;
+
+    background: linear-gradient(
+        145deg,
+        #2c1307,
+        #170901
+    );
+
+    box-shadow:
+        0 8px 24px rgba(35,15,3,.12),
+        0 0 9px rgba(212,175,55,.13);
+
+    animation: portfolio-card-enter .45s ease both;
+
+    transition:
+        transform .3s ease,
+        box-shadow .3s ease,
+        border-color .3s ease;
+}
+
+.portfolio-project-card::before {
+    content: "";
+
+    position: absolute;
+    inset: 0;
+
+    z-index: 1;
+
+    border: 1px solid rgba(243,217,139,.15);
+
+    border-radius: inherit;
+
+    pointer-events: none;
+}
+
+.portfolio-project-card:hover {
+    transform: translateY(-7px);
+
+    border-color: var(--pf-light);
+
+    box-shadow:
+        0 15px 32px rgba(35,15,3,.23),
+        0 0 9px rgba(212,175,55,.3),
+        0 0 25px rgba(212,175,55,.15);
+}
+
+@keyframes portfolio-card-enter {
+    from {
+        opacity: 0;
+        transform: translateY(13px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* =====================================================
+   7. MINIATURAS DOS PROJETOS
+===================================================== */
+
+.portfolio-project-visual {
+    position: relative;
+
+    width: 100%;
+
+    aspect-ratio: 16 / 10;
+
+    overflow: hidden;
+
+    background:
+        radial-gradient(circle at center,
+            #533016,
+            #170901);
+}
+
+.portfolio-project-visual img {
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    transition: transform .5s ease;
+}
+
+.portfolio-project-card:hover
+.portfolio-project-visual img {
+    transform: scale(1.055);
+}
+
+.portfolio-project-placeholder {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 100%;
+    height: 100%;
+
+    color: var(--pf-gold);
+
+    font-size: 3rem;
+
+    background:
+        radial-gradient(circle at center,
+            rgba(212,175,55,.17),
+            transparent 65%),
+        linear-gradient(135deg,
+            #49230d,
+            #150801);
+}
+
+.portfolio-project-type {
+    position: absolute;
+
+    top: 12px;
+    right: 12px;
+
+    display: inline-flex;
+    align-items: center;
+
+    gap: 6px;
+
+    padding: 7px 10px;
+
+    border: 1px solid rgba(243,217,139,.55);
+
+    border-radius: 30px;
+
+    background: rgba(20,8,1,.88);
+
+    color: var(--pf-light);
+
+    font-size: .65rem;
+    font-weight: 700;
+    letter-spacing: .5px;
+
+    backdrop-filter: blur(5px);
+}
+
+.portfolio-project-number {
+    position: absolute;
+
+    bottom: 11px;
+    left: 13px;
+
+    color: rgba(255,255,255,.85);
+
+    font-size: .7rem;
+    font-weight: 700;
+
+    text-shadow: 0 2px 7px #000;
+}
+
+
+/* =====================================================
+   8. INFORMAÇÕES DOS PROJETOS
+===================================================== */
+
+.portfolio-project-info {
+    display: flex;
+    flex-direction: column;
+
+    flex: 1;
+
+    padding: 18px 19px 20px;
+
+    color: #fff;
+}
+
+.portfolio-project-category {
+    margin-bottom: 7px;
+
+    color: var(--pf-gold);
+
+    font-size: .7rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+
+    text-transform: uppercase;
+}
+
+.portfolio-project-info h3 {
+    margin: 0 0 9px;
+
+    color: #fff3de;
+
+    font-family: var(--font-title, 'Playfair Display', serif);
+
+    font-size: 1.14rem;
+    line-height: 1.4;
+
+    overflow-wrap: anywhere;
+}
+
+.portfolio-project-info p {
+    flex: 1;
+
+    margin: 0 0 17px;
+
+    color: #d5c3af;
+
+    font-size: .79rem;
+    line-height: 1.7;
+
+    overflow-wrap: anywhere;
+}
+
+.portfolio-project-open {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 9px;
+
+    width: 100%;
+    min-height: 38px;
+
+    padding: 9px 13px;
+
+    border: 1px solid rgba(212,175,55,.65);
+
+    border-radius: 8px;
+
+    background: rgba(212,175,55,.08);
+
+    color: var(--pf-light);
+
+    font-size: .76rem;
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition: .25s ease;
+}
+
+.portfolio-project-open:hover {
+    background: var(--pf-gold);
+
+    color: #241006;
+
+    box-shadow: 0 0 13px rgba(212,175,55,.23);
+}
+
+.portfolio-project-open i {
+    transition: transform .2s ease;
+}
+
+.portfolio-project-open:hover i {
+    transform: translateX(4px);
+}
+
+
+/* =====================================================
+   9. SETAS DO CARROSSEL
+===================================================== */
+
+.portfolio-arrow {
+    position: absolute;
+
+    top: 42%;
+
+    z-index: 5;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 43px;
+    height: 43px;
+
+    border: 1px solid var(--pf-gold);
+
+    border-radius: 50%;
+
+    background: #261004;
+
+    color: var(--pf-light);
+
+    font-size: .95rem;
+
+    cursor: pointer;
+
+    box-shadow: 0 0 12px rgba(212,175,55,.22);
+
+    transition: .25s ease;
+}
+
+.portfolio-arrow-prev {
+    left: -19px;
+}
+
+.portfolio-arrow-next {
+    right: -19px;
+}
+
+.portfolio-arrow:hover:not(:disabled) {
+    transform: scale(1.1);
+
+    background: var(--pf-gold);
+
+    color: #241006;
+
+    box-shadow: 0 0 19px rgba(212,175,55,.45);
+}
+
+.portfolio-arrow:disabled {
+    opacity: .3;
+
+    cursor: not-allowed;
+
+    box-shadow: none;
+}
+
+
+/* =====================================================
+   10. CARREGAMENTO E ESTADO VAZIO
+===================================================== */
+
+.portfolio-loading,
+.portfolio-empty {
+    grid-column: 1 / -1;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    min-height: 260px;
+
+    padding: 30px;
+
+    border: 1px dashed rgba(167,123,39,.4);
+
+    border-radius: 15px;
+
+    text-align: center;
+
+    background: rgba(255,255,255,.55);
+}
+
+.portfolio-loading-icon,
+.portfolio-empty-icon {
+    display: grid;
+    place-items: center;
+
+    width: 65px;
+    height: 65px;
+
+    margin-bottom: 15px;
+
+    border: 1px solid var(--pf-gold);
+
+    border-radius: 50%;
+
+    background: #fff2d4;
+
+    color: #a77b27;
+
+    font-size: 1.6rem;
+}
+
+.portfolio-loading h3,
+.portfolio-empty h3 {
+    margin: 0 0 8px;
+
+    color: var(--pf-dark);
+
+    font-family: var(--font-title, 'Playfair Display', serif);
+}
+
+.portfolio-loading p,
+.portfolio-empty p {
+    margin: 0;
+
+    color: var(--pf-muted);
+
+    font-size: .85rem;
+    line-height: 1.7;
+}
+
+
+/* =====================================================
+   11. PROCESSO DE TRABALHO
+===================================================== */
+
+.portfolio-process {
+    padding: 75px 6%;
+
+    background:
+        radial-gradient(circle at center,
+            rgba(212,175,55,.13),
+            transparent 55%),
+        linear-gradient(120deg,
+            #160800,
+            #351606,
+            #160800);
+}
+
+.portfolio-process-heading {
+    margin: 0 auto 40px;
+
+    text-align: center;
+}
+
+.portfolio-process-heading > span {
+    color: var(--pf-gold);
+
+    font-size: .72rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.portfolio-process-heading h2 {
+    margin: 12px 0 0;
+
+    color: #fff3de;
+
+    font-family: var(--font-title, 'Playfair Display', serif);
+
+    font-size: clamp(1.6rem, 3vw, 2.25rem);
+}
+
+.portfolio-process-grid {
+    display: grid;
+
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+
+    gap: 18px;
+
+    max-width: 1150px;
+
+    margin: auto;
+}
+
+.portfolio-process-card {
+    position: relative;
+
+    padding: 26px 18px;
+
+    border: 1px solid rgba(212,175,55,.55);
+
+    border-radius: 13px;
+
+    background: rgba(255,255,255,.035);
+
+    text-align: center;
+
+    transition: .25s ease;
+}
+
+.portfolio-process-card:hover {
+    transform: translateY(-5px);
+
+    box-shadow: 0 0 18px rgba(212,175,55,.13);
+}
+
+.portfolio-process-number {
+    position: absolute;
+
+    top: 12px;
+    right: 13px;
+
+    color: rgba(212,175,55,.35);
+
+    font-size: .8rem;
+    font-weight: 700;
+}
+
+.portfolio-process-icon {
+    display: grid;
+    place-items: center;
+
+    width: 52px;
+    height: 52px;
+
+    margin: 0 auto 16px;
+
+    border: 1px solid var(--pf-gold);
+
+    border-radius: 14px;
+
+    color: var(--pf-gold);
+
+    font-size: 1.25rem;
+}
+
+.portfolio-process-card h3 {
+    margin: 0 0 8px;
+
+    color: var(--pf-light);
+
+    font-size: .95rem;
+}
+
+.portfolio-process-card p {
+    margin: 0;
+
+    color: #cdbca8;
+
+    font-size: .77rem;
+    line-height: 1.7;
+}
+
+
+/* =====================================================
+   12. CHAMADA FINAL
+===================================================== */
+
+.portfolio-cta {
+    position: relative;
+
+    padding: 80px 20px;
+
+    overflow: hidden;
+
+    background: linear-gradient(120deg, #170800, #43200a);
+
+    text-align: center;
+}
+
+.portfolio-cta-glow {
+    position: absolute;
+
+    top: -200px;
+    left: 50%;
+
+    width: 420px;
+    height: 420px;
+
+    transform: translateX(-50%);
+
+    border-radius: 50%;
+
+    background: rgba(212,175,55,.18);
+
+    filter: blur(100px);
+
+    pointer-events: none;
+}
+
+.portfolio-cta-content {
+    position: relative;
+    z-index: 2;
+
+    max-width: 750px;
+
+    margin: auto;
+}
+
+.portfolio-cta-content > span {
+    color: var(--pf-gold);
+
+    font-size: .76rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.portfolio-cta-content h2 {
+    margin: 18px 0;
+
+    color: #fff;
+
+    font-family: var(--font-title, 'Playfair Display', serif);
+
+    font-size: clamp(2rem, 4vw, 3rem);
+}
+
+.portfolio-cta-content p {
+    margin-bottom: 26px;
+
+    color: #d8c7b4;
+
+    font-size: .9rem;
+    line-height: 1.8;
+}
+
+
+/* =====================================================
+   13. VISUALIZADOR MULTIMÉDIA
+===================================================== */
+
+.portfolio-viewer[hidden] {
+    display: none !important;
+}
+
+.portfolio-viewer {
+    position: fixed;
+
+    inset: 0;
+
+    z-index: 100000;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 20px;
+
+    background: rgba(12,5,1,.9);
+
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+}
+
+body.portfolio-viewer-open {
+    overflow: hidden;
+}
+
+.portfolio-viewer-window {
+    display: flex;
+    flex-direction: column;
+
+    width: 100%;
+    max-width: 1050px;
+
+    max-height: 92vh;
+
+    overflow: hidden;
+
+    border: 1px solid rgba(212,175,55,.7);
+
+    border-radius: 17px;
+
+    background: #fff8ed;
+
+    box-shadow:
+        0 20px 80px rgba(0,0,0,.5),
+        0 0 22px rgba(212,175,55,.14);
+
+    animation: portfolio-viewer-enter .3s ease;
+}
+
+@keyframes portfolio-viewer-enter {
+    from {
+        opacity: 0;
+        transform: translateY(15px) scale(.98);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+.portfolio-viewer-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 15px;
+
+    padding: 18px 23px;
+
+    background: linear-gradient(120deg, #210d03, #48200a);
+
+    border-bottom: 2px solid var(--pf-gold);
+}
+
+.portfolio-viewer-header span {
+    color: var(--pf-gold);
+
+    font-size: .68rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.portfolio-viewer-header h2 {
+    margin: 5px 0 0;
+
+    color: #fff;
+
+    font-family: var(--font-title, 'Playfair Display', serif);
+
+    font-size: 1.2rem;
+    line-height: 1.4;
+}
+
+.portfolio-viewer-close {
+    display: grid;
+    place-items: center;
+
+    flex: 0 0 40px;
+
+    width: 40px;
+    height: 40px;
+
+    border: 1px solid rgba(212,175,55,.5);
+
+    border-radius: 50%;
+
+    background: rgba(255,255,255,.07);
+
+    color: #fff;
+
+    font-size: 1rem;
+
+    cursor: pointer;
+
+    transition: .2s ease;
+}
+
+.portfolio-viewer-close:hover {
+    background: var(--pf-gold);
+
+    color: var(--pf-dark);
+
+    transform: rotate(90deg);
+}
+
+.portfolio-viewer-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    min-height: 220px;
+    max-height: 67vh;
+
+    padding: 20px;
+
+    overflow: auto;
+
+    background:
+        radial-gradient(circle at center, #48240d, #170800);
+}
+
+.portfolio-viewer-content > img {
+    display: block;
+
+    max-width: 100%;
+    max-height: 62vh;
+
+    width: auto;
+    height: auto;
+
+    object-fit: contain;
+
+    border-radius: 7px;
+}
+
+.portfolio-viewer-content > video {
+    display: block;
+
+    width: 100%;
+    max-height: 62vh;
+
+    background: #000;
+
+    border-radius: 8px;
+}
+
+.portfolio-viewer-content > audio {
+    width: min(100%, 650px);
+}
+
+.portfolio-viewer-content > iframe {
+    display: block;
+
+    width: 100%;
+
+    min-height: 60vh;
+
+    border: 0;
+
+    border-radius: 8px;
+
+    background: white;
+}
+
+.portfolio-file-panel {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    gap: 15px;
+
+    max-width: 500px;
+
+    padding: 30px 20px;
+
+    text-align: center;
+
+    color: #fff;
+}
+
+.portfolio-file-panel > i {
+    color: var(--pf-gold);
+
+    font-size: 4rem;
+}
+
+.portfolio-file-panel h3 {
+    margin: 0;
+
+    color: #fff3de;
+
+    overflow-wrap: anywhere;
+}
+
+.portfolio-file-panel p {
+    color: #ddcbb7;
+
+    line-height: 1.7;
+}
+
+.portfolio-file-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+
+    gap: 10px;
+}
+
+.portfolio-file-actions a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 8px;
+
+    padding: 10px 17px;
+
+    border: 1px solid var(--pf-gold);
+
+    border-radius: 25px;
+
+    background: var(--pf-gold);
+
+    color: #241006;
+
+    font-size: .8rem;
+    font-weight: 700;
+}
+
+.portfolio-file-actions a.secondary {
+    background: transparent;
+
+    color: var(--pf-light);
+}
+
+.portfolio-viewer-footer {
+    padding: 15px 22px;
+
+    background: #fffaf1;
+
+    border-top: 1px solid #e9ddc8;
+}
+
+.portfolio-viewer-footer span {
+    color: #a17a23;
+
+    font-size: .72rem;
+    font-weight: 700;
+
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.portfolio-viewer-footer p {
+    margin: 5px 0 0;
+
+    color: #786b5a;
+
+    font-size: .84rem;
+    line-height: 1.7;
+}
+
+.portfolio-viewer-message {
+    color: #f3d98b;
+
+    text-align: center;
+
+    line-height: 1.7;
+}
+
+
+/* =====================================================
+   14. ACESSIBILIDADE
+===================================================== */
+
+.portfolio-page button:focus-visible,
+.portfolio-viewer button:focus-visible,
+.portfolio-viewer a:focus-visible {
+    outline: 3px solid rgba(212,175,55,.65);
+
+    outline-offset: 4px;
+}
+
+
+/* =====================================================
+   15. TABLETS
+===================================================== */
+
+@media (max-width: 1000px) {
+
+    .portfolio-section {
+        padding-left: 5%;
+        padding-right: 5%;
+    }
+
+    .portfolio-carousel-track {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .portfolio-carousel-track.count-1 {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .portfolio-process-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .portfolio-arrow-prev {
+        left: -12px;
+    }
+
+    .portfolio-arrow-next {
+        right: -12px;
+    }
+
+}
+
+
+/* =====================================================
+   16. TELEMÓVEIS
+===================================================== */
+
+@media (max-width: 600px) {
+
+    .portfolio-hero {
+        min-height: 380px;
+
+        padding: 70px 20px 75px;
+    }
+
+    .portfolio-hero h1 {
+        font-size: 2.4rem;
+    }
+
+    .portfolio-hero-content > p {
+        font-size: .85rem;
+    }
+
+    .portfolio-hero-bottom {
+        gap: 8px;
+
+        font-size: .56rem;
+        letter-spacing: 1px;
+    }
+
+    .portfolio-hero-line {
+        width: 18px;
+    }
+
+    .portfolio-section {
+        padding: 55px 17px;
+    }
+
+    .portfolio-section-heading {
+        margin-bottom: 28px;
+    }
+
+    .portfolio-section-heading p {
+        font-size: .83rem;
+    }
+
+    .portfolio-filters {
+        justify-content: flex-start;
+        flex-wrap: nowrap;
+
+        overflow-x: auto;
+
+        padding: 4px 2px 12px;
+
+        margin-bottom: 23px;
+    }
+
+    .portfolio-filter {
+        flex: 0 0 auto;
+
+        padding: 9px 13px;
+
+        font-size: .73rem;
+    }
+
+    .portfolio-carousel-track,
+    .portfolio-carousel-track.count-2,
+    .portfolio-carousel-track.count-3 {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .portfolio-project-info {
+        padding: 15px;
+    }
+
+    .portfolio-project-info h3 {
+        font-size: 1.06rem;
+    }
+
+    .portfolio-project-info p {
+        font-size: .8rem;
+    }
+
+    .portfolio-arrow {
+        top: 38%;
+
+        width: 36px;
+        height: 36px;
+
+        font-size: .8rem;
+    }
+
+    .portfolio-arrow-prev {
+        left: -8px;
+    }
+
+    .portfolio-arrow-next {
+        right: -8px;
+    }
+
+    .portfolio-carousel-header {
+        align-items: flex-start;
+        flex-direction: column;
+
+        gap: 7px;
+    }
+
+    .portfolio-carousel-footer {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .portfolio-process {
+        padding: 55px 18px;
+    }
+
+    .portfolio-process-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .portfolio-cta {
+        padding: 60px 20px;
+    }
+
+    .portfolio-viewer {
+        padding: 0;
+
+        align-items: stretch;
+    }
+
+    .portfolio-viewer-window {
+        width: 100%;
+        height: 100%;
+
+        max-height: 100%;
+
+        border: 0;
+        border-radius: 0;
+    }
+
+    .portfolio-viewer-header {
+        padding: 15px;
+    }
+
+    .portfolio-viewer-content {
+        flex: 1;
+
+        max-height: none;
+
+        padding: 12px;
+    }
+
+    .portfolio-viewer-content > img {
+        max-height: 55vh;
+    }
+
+    .portfolio-viewer-content > video {
+        max-height: 55vh;
+    }
+
+    .portfolio-viewer-content > iframe {
+        min-height: 55vh;
+    }
+
+}
+
+
+/* =====================================================
+   17. ECRÃS PEQUENOS
+===================================================== */
+
+@media (max-width: 380px) {
+
+    .portfolio-hero h1 {
+        font-size: 2rem;
+    }
+
+    .portfolio-carousel-status {
+        flex-wrap: wrap;
+    }
+
+    .portfolio-project-info {
+        padding: 13px;
+    }
+
+}
+
+
+/* =====================================================
+   18. MOVIMENTO REDUZIDO
+===================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .portfolio-page *,
+    .portfolio-page *::before,
+    .portfolio-page *::after,
+    .portfolio-viewer,
+    .portfolio-viewer * {
+        animation-duration: .01ms !important;
+
+        transition-duration: .01ms !important;
+    }
+
+}

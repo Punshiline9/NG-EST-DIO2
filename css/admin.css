@@ -1,0 +1,1863 @@
+
+/* =====================================================
+   NG STUDIO — PAINEL ADMINISTRATIVO
+   Design profissional
+   Castanho | Dourado | Creme
+===================================================== */
+
+:root {
+    --admin-dark: #241006;
+    --admin-medium: #421d0a;
+    --admin-gold: #d4af37;
+    --admin-gold-light: #f3d98b;
+    --admin-cream: #fff8eb;
+    --admin-bg: #f5f2ec;
+    --admin-white: #ffffff;
+    --admin-text: #30251d;
+    --admin-muted: #81776e;
+    --admin-border: #e9dfce;
+    --admin-danger: #b93636;
+    --admin-sidebar-width: 265px;
+}
+
+
+/* =====================================================
+   1. CONFIGURAÇÃO GERAL
+===================================================== */
+
+.admin-body {
+    display: flex;
+    align-items: stretch;
+
+    width: 100%;
+    min-height: 100vh;
+
+    margin: 0;
+    padding: 0;
+
+    overflow-x: hidden;
+
+    background: var(--admin-bg);
+    color: var(--admin-text);
+
+    font-family: var(--font-main, 'Poppins', sans-serif);
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.admin-body *,
+.admin-body *::before,
+.admin-body *::after {
+    box-sizing: border-box;
+}
+
+.admin-body button,
+.admin-body input,
+.admin-body textarea,
+.admin-body select {
+    font-family: inherit;
+}
+
+.admin-body button {
+    cursor: pointer;
+}
+
+.admin-body img {
+    max-width: 100%;
+}
+
+
+/* =====================================================
+   2. BARRA LATERAL
+===================================================== */
+
+.admin-body .sidebar {
+    position: sticky;
+    top: 0;
+
+    display: flex;
+    flex-direction: column;
+
+    flex: 0 0 var(--admin-sidebar-width);
+
+    width: var(--admin-sidebar-width);
+    height: 100vh;
+
+    padding: 0;
+
+    overflow-y: auto;
+    overflow-x: hidden;
+
+    background: linear-gradient(
+        180deg,
+        #210c03 0%,
+        #351707 55%,
+        #1c0902 100%
+    );
+
+    color: #fff;
+
+    box-shadow: 4px 0 20px rgba(25, 10, 2, .12);
+
+    z-index: 100;
+}
+
+.admin-body .sidebar::-webkit-scrollbar {
+    width: 5px;
+}
+
+.admin-body .sidebar::-webkit-scrollbar-thumb {
+    background: rgba(212, 175, 55, .45);
+    border-radius: 20px;
+}
+
+
+/* Cabeçalho lateral */
+
+.admin-body .sidebar-header {
+    padding: 27px 20px 24px;
+
+    border-bottom: 1px solid rgba(212, 175, 55, .22);
+
+    text-align: center;
+}
+
+.admin-body .sidebar-header h3 {
+    margin: 0;
+
+    color: var(--admin-gold);
+
+    font-family: var(--font-title, 'Playfair Display', serif);
+    font-size: 1.45rem;
+    line-height: 1.4;
+}
+
+.admin-body .sidebar-header span {
+    display: block;
+
+    margin-top: 5px;
+
+    color: #c7b9a8;
+
+    font-size: .75rem;
+    letter-spacing: 1px;
+}
+
+
+/* Menus */
+
+.admin-body .sidebar-menu {
+    display: flex;
+    flex-direction: column;
+
+    gap: 5px;
+
+    width: 100%;
+
+    margin: 0;
+    padding: 22px 12px;
+
+    list-style: none;
+}
+
+.admin-body .sidebar-menu li {
+    display: block;
+    width: 100%;
+}
+
+.admin-body .sidebar-menu li a {
+    display: flex;
+    align-items: center;
+
+    gap: 13px;
+
+    width: 100%;
+
+    padding: 13px 15px;
+
+    border-left: 3px solid transparent;
+    border-radius: 7px;
+
+    color: #e5d9cc;
+
+    font-size: .87rem;
+    font-weight: 500;
+
+    text-decoration: none;
+
+    transition: .25s ease;
+}
+
+.admin-body .sidebar-menu li a i {
+    display: inline-flex;
+    justify-content: center;
+
+    width: 20px;
+
+    color: var(--admin-gold);
+
+    font-size: 1rem;
+}
+
+.admin-body .sidebar-menu li a:hover {
+    background: rgba(212, 175, 55, .12);
+    color: #fff;
+}
+
+.admin-body .sidebar-menu li a.active {
+    background: rgba(212, 175, 55, .16);
+
+    border-left-color: var(--admin-gold);
+
+    color: var(--admin-gold-light);
+
+    font-weight: 600;
+}
+
+
+/* Rodapé da barra lateral */
+
+.admin-body .sidebar-footer {
+    margin-top: auto;
+
+    padding: 18px 15px;
+
+    border-top: 1px solid rgba(212, 175, 55, .2);
+}
+
+.admin-body .btn-logout {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 10px;
+
+    width: 100%;
+
+    padding: 12px;
+
+    border: 1px solid rgba(255,255,255,.15);
+    border-radius: 8px;
+
+    background: rgba(255,255,255,.06);
+
+    color: #f3d9c9;
+
+    font-size: .85rem;
+    font-weight: 600;
+
+    transition: .25s ease;
+}
+
+.admin-body .btn-logout:hover {
+    background: #a52d2d;
+    border-color: #a52d2d;
+    color: #fff;
+}
+
+
+/* =====================================================
+   3. CONTEÚDO PRINCIPAL
+===================================================== */
+
+.admin-body .main-content {
+    display: flex;
+    flex-direction: column;
+
+    flex: 1;
+
+    min-width: 0;
+    min-height: 100vh;
+
+    background: var(--admin-bg);
+}
+
+
+/* =====================================================
+   4. CABEÇALHO SUPERIOR
+===================================================== */
+
+.admin-body .topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 20px;
+
+    min-height: 85px;
+
+    padding: 16px 32px;
+
+    background: #fff;
+
+    border-bottom: 1px solid var(--admin-border);
+
+    box-shadow: 0 3px 12px rgba(40, 20, 5, .035);
+}
+
+.admin-body .topbar h2 {
+    margin: 0;
+
+    color: var(--admin-dark);
+
+    font-family: var(--font-title, 'Playfair Display', serif);
+    font-size: 1.45rem;
+}
+
+
+/* Perfil no cabeçalho */
+
+.admin-body .user-profile {
+    display: flex;
+    align-items: center;
+
+    gap: 12px;
+}
+
+.admin-body .user-profile span {
+    color: var(--admin-text);
+
+    font-size: .87rem;
+    font-weight: 600;
+}
+
+.admin-body .user-profile img {
+    width: 43px;
+    height: 43px;
+
+    border-radius: 50%;
+
+    object-fit: cover;
+
+    border: 2px solid var(--admin-gold);
+    background: #eee;
+}
+
+
+/* =====================================================
+   5. ÁREA DE CONTEÚDO
+===================================================== */
+
+.admin-body .content-area {
+    width: 100%;
+    max-width: 1500px;
+
+    flex: 1;
+
+    margin: 0 auto;
+
+    padding: 30px;
+}
+
+
+/* Secções */
+
+.admin-body .admin-section {
+    width: 100%;
+
+    padding: 27px;
+
+    border: 1px solid var(--admin-border);
+    border-radius: 13px;
+
+    background: #fff;
+
+    box-shadow: 0 5px 22px rgba(43, 16, 6, .035);
+}
+
+.admin-body .admin-section h3 {
+    color: var(--admin-dark);
+
+    font-family: var(--font-title, 'Playfair Display', serif);
+    font-size: 1.35rem;
+}
+
+.admin-body .admin-section h4 {
+    color: var(--admin-dark);
+}
+
+.admin-body .admin-section-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 20px;
+
+    margin-bottom: 25px;
+}
+
+.admin-body .admin-section-header h3 {
+    margin: 0;
+}
+
+.admin-body .admin-section-header p {
+    margin-bottom: 0;
+    color: var(--admin-muted);
+}
+
+
+/* =====================================================
+   6. FORMULÁRIOS
+===================================================== */
+
+.admin-body .form-row {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: 18px;
+}
+
+.admin-body .input-group {
+    min-width: 0;
+    margin-bottom: 18px;
+}
+
+.admin-body .input-group label {
+    display: block;
+
+    margin-bottom: 7px;
+
+    color: var(--admin-dark);
+
+    font-size: .85rem;
+    font-weight: 600;
+}
+
+.admin-body .input-group input,
+.admin-body .input-group textarea,
+.admin-body .input-group select {
+    display: block;
+
+    width: 100%;
+    min-height: 43px;
+
+    padding: 11px 13px;
+
+    border: 1px solid #ded5c8;
+    border-radius: 7px;
+
+    background: #fff;
+
+    color: var(--admin-text);
+
+    font-size: .88rem;
+
+    outline: none;
+
+    transition: .2s ease;
+}
+
+.admin-body .input-group textarea {
+    min-height: 85px;
+    resize: vertical;
+}
+
+.admin-body .input-group input:focus,
+.admin-body .input-group textarea:focus,
+.admin-body .input-group select:focus {
+    border-color: var(--admin-gold);
+
+    box-shadow: 0 0 0 3px rgba(212, 175, 55, .13);
+}
+
+.admin-body .input-group input[type="file"] {
+    min-height: auto;
+    padding: 9px;
+    cursor: pointer;
+}
+
+.admin-body .input-group input[type="color"] {
+    min-height: 45px;
+    padding: 4px;
+    cursor: pointer;
+}
+
+.admin-body .input-group small {
+    display: block;
+
+    margin-top: 6px;
+
+    color: var(--admin-muted);
+    font-size: .76rem;
+}
+
+
+/* =====================================================
+   7. BOTÕES
+===================================================== */
+
+.admin-body .btn-primary,
+.admin-body .btn-secondary,
+.admin-body .btn-danger {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 8px;
+
+    width: auto;
+
+    min-height: 40px;
+
+    padding: 10px 17px;
+
+    border-radius: 7px;
+
+    font-size: .83rem;
+    font-weight: 600;
+
+    text-decoration: none;
+
+    transition: .22s ease;
+}
+
+.admin-body .btn-primary {
+    border: 1px solid var(--admin-gold);
+
+    background: linear-gradient(
+        100deg,
+        #c59b2d,
+        #e4c46e
+    );
+
+    color: #241006;
+}
+
+.admin-body .btn-primary:hover {
+    background: #e7ca7e;
+
+    transform: translateY(-2px);
+
+    box-shadow: 0 5px 14px rgba(212, 175, 55, .2);
+}
+
+.admin-body .btn-secondary {
+    border: 1px solid #d9cbb5;
+
+    background: #f7f3ec;
+
+    color: var(--admin-dark);
+}
+
+.admin-body .btn-secondary:hover {
+    border-color: var(--admin-gold);
+
+    background: #fff5db;
+}
+
+.admin-body .btn-danger {
+    border: 0;
+
+    background: var(--admin-danger);
+
+    color: #fff;
+}
+
+.admin-body .btn-danger:hover {
+    background: #922626;
+
+    transform: translateY(-1px);
+}
+
+
+/* =====================================================
+   8. FORMULÁRIO DO PORTFÓLIO
+===================================================== */
+
+.admin-body #form-container {
+    background: #fffaf1 !important;
+
+    border: 1px solid var(--admin-border);
+
+    border-left: 4px solid var(--admin-gold) !important;
+
+    border-radius: 10px;
+}
+
+
+/* =====================================================
+   9. TABELAS
+===================================================== */
+
+.admin-body .table-responsive {
+    width: 100%;
+
+    overflow-x: auto;
+
+    border: 1px solid var(--admin-border);
+    border-radius: 10px;
+
+    background: #fff;
+}
+
+.admin-body .admin-table {
+    width: 100%;
+
+    min-width: 620px;
+
+    border-collapse: collapse;
+
+    color: var(--admin-text);
+
+    font-size: .84rem;
+}
+
+.admin-body .admin-table th {
+    padding: 15px 14px;
+
+    background: #f8f2e8;
+
+    color: var(--admin-dark);
+
+    font-weight: 700;
+
+    text-align: left;
+
+    white-space: nowrap;
+
+    border-bottom: 1px solid var(--admin-border);
+}
+
+.admin-body .admin-table td {
+    padding: 13px 14px;
+
+    border-bottom: 1px solid #f0ebe3;
+
+    vertical-align: middle;
+}
+
+.admin-body .admin-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.admin-body .admin-table tbody tr:hover {
+    background: #fffdf8;
+}
+
+.admin-body .admin-table th:first-child {
+    border-radius: 9px 0 0 0;
+}
+
+.admin-body .ng-table-thumb {
+    width: 54px;
+    height: 54px;
+
+    object-fit: cover;
+
+    border-radius: 8px;
+
+    border: 1px solid var(--admin-border);
+}
+
+.admin-body .ng-empty {
+    padding: 24px;
+
+    text-align: center;
+
+    color: var(--admin-muted);
+
+    background: #faf8f4;
+
+    border-radius: 9px;
+}
+
+
+/* =====================================================
+   10. CARTÕES DE PERFIL
+===================================================== */
+
+.admin-body .ng-profile-preview {
+    display: flex;
+    align-items: center;
+
+    gap: 18px;
+
+    padding: 20px;
+    margin-bottom: 24px;
+
+    background: #fff8eb;
+
+    border: 1px solid #ead8b5;
+    border-radius: 14px;
+}
+
+.admin-body .ng-profile-preview img {
+    width: 100px;
+    height: 100px;
+
+    border-radius: 50%;
+
+    object-fit: cover;
+
+    border: 3px solid var(--admin-gold);
+
+    background: #eee;
+}
+
+.admin-body .ng-profile-preview strong {
+    color: var(--admin-dark);
+    font-size: 1.2rem;
+}
+
+.admin-body .ng-profile-preview p {
+    margin: 5px 0 0;
+    color: var(--admin-muted);
+}
+
+
+/* =====================================================
+   11. LOGÓTIPO
+===================================================== */
+
+.admin-body .ng-logo-preview {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    min-height: 130px;
+
+    margin-bottom: 22px;
+    padding: 20px;
+
+    border-radius: 12px;
+
+    background: var(--admin-dark);
+
+    color: var(--admin-gold);
+
+    font-family: var(--font-title, 'Playfair Display', serif);
+
+    font-size: 2rem;
+}
+
+.admin-body .ng-logo-preview img {
+    max-width: 240px;
+    max-height: 100px;
+
+    object-fit: contain;
+}
+
+
+/* =====================================================
+   12. IMAGEM DA PÁGINA INICIAL
+===================================================== */
+
+.admin-body .ng-wide-preview {
+    display: block;
+
+    width: 100%;
+    max-width: 620px;
+
+    max-height: 260px;
+
+    object-fit: cover;
+
+    border-radius: 12px;
+
+    margin: 10px 0 20px;
+
+    border: 1px solid #eee;
+}
+
+
+/* =====================================================
+   13. CARTÕES DE COMPETÊNCIAS E SERVIÇOS
+===================================================== */
+
+.admin-body .ng-collection-list {
+    display: grid;
+
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: 16px;
+
+    margin-top: 25px;
+}
+
+.admin-body .ng-item-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+
+    gap: 15px;
+
+    padding: 18px;
+
+    background: #fffdf8;
+
+    border: 1px solid var(--admin-border);
+
+    border-radius: 12px;
+}
+
+.admin-body .ng-item-card-main {
+    min-width: 0;
+    flex: 1;
+}
+
+.admin-body .ng-item-card h4 {
+    margin: 0 0 6px;
+    color: var(--admin-dark);
+}
+
+.admin-body .ng-item-card-main > span {
+    display: inline-block;
+
+    margin-bottom: 8px;
+
+    color: #987323;
+
+    font-size: .82rem;
+    font-weight: 600;
+}
+
+.admin-body .ng-item-card p {
+    margin: 0 0 12px;
+
+    color: #777;
+
+    line-height: 1.5;
+}
+
+.admin-body .ng-skill-track {
+    width: 100%;
+
+    height: 8px;
+
+    margin: 10px 0 5px;
+
+    overflow: hidden;
+
+    border-radius: 20px;
+
+    background: #eee6d8;
+}
+
+.admin-body .ng-skill-track span {
+    display: block;
+
+    height: 100%;
+
+    border-radius: inherit;
+
+    background: var(--admin-gold);
+}
+
+.admin-body .ng-item-card small {
+    color: #8a6a2b;
+    font-weight: 600;
+}
+
+
+/* =====================================================
+   14. BOTÕES DE AÇÃO
+===================================================== */
+
+.admin-body .ng-actions {
+    display: flex;
+    align-items: center;
+
+    flex-wrap: wrap;
+
+    gap: 7px;
+}
+
+.admin-body .ng-actions button {
+    width: auto;
+    min-width: 38px;
+
+    padding: 8px 11px;
+}
+
+
+/* =====================================================
+   15. FORMULÁRIOS DINÂMICOS
+===================================================== */
+
+.admin-body .ng-editor-form {
+    padding: 22px;
+
+    margin-bottom: 22px;
+
+    border: 1px solid var(--admin-border);
+    border-radius: 12px;
+
+    background: #fffdf8;
+}
+
+
+/* =====================================================
+   16. GESTÃO DOS EXEMPLOS MULTIMÉDIA
+===================================================== */
+
+.admin-body .ng-examples-manager {
+    width: 100%;
+
+    animation: ngExamplesAppear .3s ease;
+}
+
+@keyframes ngExamplesAppear {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* Cabeçalho */
+
+.admin-body .ng-examples-heading {
+    margin: 25px 0;
+
+    padding: 25px;
+
+    border-radius: 14px;
+
+    background: linear-gradient(
+        135deg,
+        #2b1006,
+        #512813
+    );
+
+    color: #fff;
+
+    border-left: 5px solid var(--admin-gold);
+}
+
+.admin-body .ng-examples-heading > span {
+    color: var(--admin-gold);
+
+    font-size: .75rem;
+    font-weight: 700;
+
+    letter-spacing: 2px;
+}
+
+.admin-body .ng-examples-heading h3 {
+    margin: 10px 0;
+
+    color: #fff;
+
+    font-family: var(--font-title, 'Playfair Display', serif);
+
+    font-size: 1.7rem;
+}
+
+.admin-body .ng-examples-heading p {
+    margin: 0;
+
+    max-width: 650px;
+
+    color: #eadfd3;
+
+    line-height: 1.7;
+}
+
+
+/* Formulário */
+
+.admin-body .ng-example-form {
+    padding: 25px;
+
+    margin: 22px 0 30px;
+
+    background: #fffdf8;
+
+    border: 1px solid var(--admin-border);
+
+    border-radius: 14px;
+
+    box-shadow: 0 5px 20px rgba(43, 16, 6, .04);
+}
+
+.admin-body .ng-example-form .input-group {
+    margin-bottom: 18px;
+}
+
+.admin-body .ng-example-form label {
+    display: block;
+
+    margin-bottom: 8px;
+
+    font-weight: 600;
+
+    color: var(--admin-dark);
+}
+
+.admin-body .ng-example-form input,
+.admin-body .ng-example-form textarea,
+.admin-body .ng-example-form select {
+    width: 100%;
+
+    padding: 12px 14px;
+
+    border: 1px solid #ded4c4;
+
+    border-radius: 8px;
+
+    background: #fff;
+
+    color: #33251c;
+
+    font-family: var(--font-main, 'Poppins', sans-serif);
+
+    font-size: .92rem;
+
+    outline: none;
+
+    transition: border-color .2s, box-shadow .2s;
+}
+
+.admin-body .ng-example-form input:focus,
+.admin-body .ng-example-form textarea:focus,
+.admin-body .ng-example-form select:focus {
+    border-color: var(--admin-gold);
+
+    box-shadow: 0 0 0 3px rgba(212, 175, 55, .13);
+}
+
+.admin-body .ng-example-form input[type="file"] {
+    padding: 10px;
+    cursor: pointer;
+}
+
+.admin-body .ng-example-form small {
+    display: block;
+
+    margin-top: 7px;
+
+    color: var(--admin-muted);
+
+    line-height: 1.5;
+}
+
+
+/* Ficheiro atual */
+
+.admin-body .ng-example-current {
+    min-height: 0;
+
+    margin: 0 0 15px;
+    padding: 0;
+
+    color: #8a6a2b;
+
+    font-size: .85rem;
+    font-weight: 600;
+}
+
+.admin-body .ng-example-current:not(:empty) {
+    padding: 12px 15px;
+
+    background: #fff8e9;
+
+    border: 1px solid #ead8b5;
+
+    border-radius: 8px;
+}
+
+
+/* Botões do formulário multimédia */
+
+.admin-body .ng-example-form-actions {
+    display: flex;
+    align-items: center;
+
+    flex-wrap: wrap;
+
+    gap: 10px;
+
+    margin-top: 20px;
+}
+
+.admin-body .ng-example-form-actions button {
+    width: auto;
+    min-height: 43px;
+}
+
+
+/* Lista dos exemplos */
+
+.admin-body .ng-examples-list-section {
+    margin-top: 35px;
+}
+
+.admin-body .ng-examples-list-section > h3 {
+    margin-bottom: 18px;
+
+    color: var(--admin-dark);
+
+    font-family: var(--font-title, 'Playfair Display', serif);
+
+    font-size: 1.3rem;
+}
+
+.admin-body .ng-examples-list {
+    display: grid;
+
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: 16px;
+}
+
+
+/* Cartão de exemplo */
+
+.admin-body .ng-example-admin-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 15px;
+
+    min-width: 0;
+
+    padding: 17px;
+
+    background: #fff;
+
+    border: 1px solid var(--admin-border);
+
+    border-radius: 12px;
+
+    transition: transform .2s, box-shadow .2s;
+}
+
+.admin-body .ng-example-admin-card:hover {
+    transform: translateY(-2px);
+
+    box-shadow: 0 7px 20px rgba(43, 16, 6, .07);
+}
+
+
+/* Informação do exemplo */
+
+.admin-body .ng-example-admin-info {
+    display: flex;
+    align-items: flex-start;
+
+    gap: 13px;
+
+    min-width: 0;
+
+    flex: 1;
+}
+
+.admin-body .ng-example-admin-info > div:last-child {
+    min-width: 0;
+}
+
+.admin-body .ng-example-admin-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex: 0 0 45px;
+
+    width: 45px;
+    height: 45px;
+
+    border-radius: 11px;
+
+    background: #fff5dc;
+
+    color: #a17a23;
+
+    font-size: 1.15rem;
+}
+
+.admin-body .ng-example-admin-info h4 {
+    margin: 0 0 5px;
+
+    color: var(--admin-dark);
+
+    font-size: .98rem;
+
+    overflow-wrap: anywhere;
+}
+
+.admin-body .ng-example-admin-info span {
+    display: inline-block;
+
+    margin-bottom: 6px;
+
+    color: #987323;
+
+    font-size: .75rem;
+    font-weight: 700;
+
+    text-transform: uppercase;
+
+    letter-spacing: .5px;
+}
+
+.admin-body .ng-example-admin-info p {
+    margin: 0;
+
+    color: #777;
+
+    font-size: .85rem;
+    line-height: 1.5;
+
+    overflow-wrap: anywhere;
+}
+
+
+/* Ações dos exemplos */
+
+.admin-body .ng-example-admin-card .ng-actions {
+    flex-wrap: wrap;
+
+    justify-content: flex-end;
+
+    flex-shrink: 0;
+}
+
+.admin-body .ng-example-admin-card .ng-actions button {
+    font-size: .78rem;
+}
+
+
+/* =====================================================
+   17. PESQUISA E FILTROS DO PAINEL
+===================================================== */
+
+.admin-body .competencia-toolbar {
+    display: grid;
+
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: 18px;
+
+    margin: 25px 0;
+}
+
+.admin-body .competencias-stats {
+    display: grid;
+
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    gap: 15px;
+
+    margin-bottom: 25px;
+}
+
+.admin-body .competencia-stat-card {
+    display: flex;
+    align-items: center;
+
+    gap: 15px;
+
+    padding: 20px;
+
+    border: 1px solid var(--admin-border);
+
+    border-radius: 11px;
+
+    background: #fffdf8;
+}
+
+.admin-body .competencia-stat-card > i {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 45px;
+    height: 45px;
+
+    border-radius: 12px;
+
+    background: #fff3d8;
+
+    color: #a17a23;
+
+    font-size: 1.2rem;
+}
+
+.admin-body .competencia-stat-card span {
+    display: block;
+
+    color: var(--admin-muted);
+
+    font-size: .75rem;
+}
+
+.admin-body .competencia-stat-card strong {
+    display: block;
+
+    color: var(--admin-dark);
+
+    font-size: 1.35rem;
+}
+
+.admin-body .competencia-form-container {
+    padding: 23px;
+
+    margin-bottom: 25px;
+
+    border: 1px solid var(--admin-border);
+
+    border-radius: 12px;
+
+    background: #fffdf8;
+}
+
+.admin-body .competencia-form-container h4 {
+    margin-top: 0;
+}
+
+.admin-body .competencia-form-actions {
+    display: flex;
+    flex-wrap: wrap;
+
+    gap: 10px;
+
+    margin-top: 20px;
+}
+
+.admin-body .competencia-nota {
+    margin-top: 20px;
+
+    color: var(--admin-muted);
+
+    font-size: .8rem;
+
+    line-height: 1.7;
+}
+
+
+/* =====================================================
+   18. MENSAGENS
+===================================================== */
+
+.admin-body .ng-message {
+    padding: 18px;
+
+    margin-bottom: 14px;
+
+    border: 1px solid var(--admin-border);
+
+    border-radius: 10px;
+
+    background: #fff;
+}
+
+.admin-body .ng-message strong {
+    color: var(--admin-dark);
+}
+
+.admin-body .ng-message p {
+    color: var(--admin-muted);
+    line-height: 1.7;
+}
+
+
+/* =====================================================
+   19. ESTADOS VAZIOS
+===================================================== */
+
+.admin-body .ng-empty,
+.admin-body .ng-examples-list .ng-empty {
+    grid-column: 1 / -1;
+
+    padding: 28px;
+
+    text-align: center;
+
+    color: var(--admin-muted);
+
+    background: #faf8f4;
+
+    border: 1px dashed #e2d4bd;
+
+    border-radius: 10px;
+}
+
+
+/* =====================================================
+   20. NOTIFICAÇÕES
+===================================================== */
+
+#ng-admin-toast {
+    position: fixed;
+
+    right: 24px;
+    bottom: 24px;
+
+    z-index: 999999;
+
+    max-width: min(420px, calc(100vw - 32px));
+
+    padding: 14px 20px;
+
+    border-radius: 10px;
+
+    background: #2b1006;
+
+    color: #fff0d5;
+
+    border: 1px solid #d4af37;
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, .2);
+
+    opacity: 0;
+
+    transform: translateY(12px);
+
+    pointer-events: none;
+
+    transition: .25s ease;
+}
+
+#ng-admin-toast.show {
+    opacity: 1;
+
+    transform: translateY(0);
+}
+
+
+/* =====================================================
+   21. RODAPÉ DO PAINEL
+===================================================== */
+
+.admin-body .admin-footer-name {
+    padding: 30px 20px;
+
+    margin: 0 30px 25px;
+
+    text-align: center;
+
+    border-top: 1px solid var(--admin-border);
+}
+
+.admin-body .admin-footer-name h1 {
+    margin: 0;
+
+    color: var(--admin-dark);
+
+    font-family: var(--font-title, 'Playfair Display', serif);
+}
+
+.admin-body .admin-footer-name p {
+    margin-top: 8px;
+
+    color: var(--admin-muted);
+
+    font-size: .85rem;
+}
+
+
+/* =====================================================
+   22. ACESSIBILIDADE
+===================================================== */
+
+.admin-body button:focus-visible,
+.admin-body a:focus-visible,
+.admin-body input:focus-visible,
+.admin-body textarea:focus-visible,
+.admin-body select:focus-visible {
+    outline: 3px solid rgba(212, 175, 55, .38);
+
+    outline-offset: 3px;
+}
+
+.admin-body button:disabled {
+    opacity: .55;
+
+    cursor: not-allowed;
+
+    transform: none;
+}
+
+
+/* =====================================================
+   23. RESPONSIVIDADE — TABLETS
+===================================================== */
+
+@media (max-width: 1050px) {
+
+    :root {
+        --admin-sidebar-width: 225px;
+    }
+
+    .admin-body .content-area {
+        padding: 22px;
+    }
+
+    .admin-body .admin-section {
+        padding: 22px;
+    }
+
+    .admin-body .ng-examples-list {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+/* =====================================================
+   24. RESPONSIVIDADE — TELEMÓVEIS
+===================================================== */
+
+@media (max-width: 768px) {
+
+    .admin-body {
+        display: flex;
+
+        flex-direction: column;
+
+        overflow-x: hidden;
+        overflow-y: auto;
+    }
+
+
+    /* Barra lateral */
+
+    .admin-body .sidebar {
+        position: relative;
+
+        top: auto;
+
+        width: 100%;
+        height: auto;
+
+        min-height: 0;
+
+        flex: 0 0 auto;
+
+        flex-direction: row;
+
+        flex-wrap: wrap;
+
+        justify-content: space-between;
+        align-items: center;
+
+        padding: 8px 12px;
+
+        overflow: visible;
+    }
+
+
+    .admin-body .sidebar-header {
+        padding: 8px 10px;
+
+        border-bottom: none;
+
+        text-align: left;
+    }
+
+
+    .admin-body .sidebar-header h3 {
+        font-size: 1.1rem;
+    }
+
+
+    .admin-body .sidebar-header span {
+        font-size: .68rem;
+    }
+
+
+    .admin-body .sidebar-menu {
+        display: flex;
+
+        flex-direction: row;
+
+        flex-wrap: nowrap;
+
+        overflow-x: auto;
+
+        width: 100%;
+
+        order: 3;
+
+        padding: 8px 0;
+
+        gap: 5px;
+    }
+
+
+    .admin-body .sidebar-menu li {
+        flex: 0 0 auto;
+        width: auto;
+    }
+
+
+    .admin-body .sidebar-menu li a {
+        width: auto;
+
+        padding: 10px 13px;
+
+        font-size: .78rem;
+
+        white-space: nowrap;
+
+        border-left: none;
+
+        border-bottom: 3px solid transparent;
+    }
+
+
+    .admin-body .sidebar-menu li a.active {
+        border-left: none;
+
+        border-bottom: 3px solid var(--admin-gold);
+    }
+
+
+    .admin-body .sidebar-footer {
+        border: none;
+
+        margin: 0;
+
+        padding: 5px;
+    }
+
+
+    .admin-body .btn-logout {
+        width: auto;
+
+        padding: 9px 11px;
+
+        font-size: .75rem;
+    }
+
+
+    /* Conteúdo principal */
+
+    .admin-body .main-content {
+        width: 100%;
+        min-height: 0;
+    }
+
+
+    .admin-body .topbar {
+        min-height: 70px;
+
+        padding: 13px 18px;
+    }
+
+
+    .admin-body .topbar h2 {
+        font-size: 1.15rem;
+    }
+
+
+    .admin-body .user-profile span {
+        font-size: .76rem;
+    }
+
+
+    .admin-body .user-profile img {
+        width: 38px;
+        height: 38px;
+    }
+
+
+    .admin-body .content-area {
+        padding: 16px;
+    }
+
+
+    .admin-body .admin-section {
+        padding: 18px;
+    }
+
+
+    .admin-body .admin-section-header {
+        align-items: flex-start;
+    }
+
+
+    /* Formulários */
+
+    .admin-body .form-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+
+    .admin-body .ng-collection-list {
+        grid-template-columns: 1fr;
+    }
+
+
+    .admin-body .ng-item-card {
+        flex-direction: column;
+    }
+
+
+    .admin-body .ng-actions {
+        width: 100%;
+    }
+
+
+    .admin-body .ng-actions button {
+        flex: 1;
+    }
+
+
+    /* Competências */
+
+    .admin-body .competencias-stats {
+        grid-template-columns: 1fr;
+    }
+
+
+    .admin-body .competencia-toolbar {
+        grid-template-columns: 1fr;
+    }
+
+
+    /* Exemplos */
+
+    .admin-body .ng-examples-list {
+        grid-template-columns: 1fr;
+    }
+
+
+    .admin-body .ng-example-admin-card {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+
+    .admin-body .ng-example-admin-card .ng-actions {
+        width: 100%;
+        justify-content: stretch;
+    }
+
+
+    .admin-body .ng-example-admin-card .ng-actions button {
+        flex: 1;
+    }
+
+
+    .admin-body .ng-example-form-actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+
+    .admin-body .ng-example-form-actions button {
+        width: 100%;
+    }
+
+
+    .admin-body .ng-examples-heading {
+        padding: 20px;
+    }
+
+
+    .admin-body .ng-examples-heading h3 {
+        font-size: 1.35rem;
+    }
+
+
+    /* Perfil */
+
+    .admin-body .ng-profile-preview {
+        align-items: flex-start;
+    }
+
+
+    .admin-body .ng-profile-preview img {
+        width: 76px;
+        height: 76px;
+    }
+
+
+    /* Rodapé */
+
+    .admin-body .admin-footer-name {
+        margin: 0 16px 20px;
+    }
+
+
+    .admin-body .admin-footer-name h1 {
+        font-size: 2.2rem !important;
+    }
+
+
+    #ng-admin-toast {
+        right: 16px;
+        bottom: 16px;
+    }
+
+}
+
+
+/* =====================================================
+   25. TELEMÓVEIS PEQUENOS
+===================================================== */
+
+@media (max-width: 420px) {
+
+    .admin-body .content-area {
+        padding: 10px;
+    }
+
+    .admin-body .admin-section {
+        padding: 14px;
+    }
+
+    .admin-body .admin-section-header {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .admin-body .admin-section-header > button {
+        width: 100%;
+    }
+
+    .admin-body .topbar {
+        padding: 12px;
+    }
+
+    .admin-body .topbar h2 {
+        font-size: 1rem;
+    }
+
+    .admin-body .user-profile {
+        gap: 7px;
+    }
+
+    .admin-body .user-profile span {
+        font-size: .68rem;
+    }
+
+    .admin-body .user-profile img {
+        width: 34px;
+        height: 34px;
+    }
+
+    .admin-body .ng-example-form {
+        padding: 15px;
+    }
+
+    .admin-body .ng-example-admin-info {
+        gap: 9px;
+    }
+
+}
+
+
+/* =====================================================
+   26. MOVIMENTO REDUZIDO
+===================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .admin-body *,
+    .admin-body *::before,
+    .admin-body *::after {
+        animation-duration: .01ms !important;
+
+        transition-duration: .01ms !important;
+    }
+
+}

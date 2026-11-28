@@ -1,0 +1,662 @@
+
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#2b1006">
+
+    <meta name="description" content="Painel administrativo do NG Studio.">
+
+    <title>Painel Admin | NG Studio</title>
+
+    <!-- FONTES -->
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Playfair+Display:wght@700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <!-- FONT AWESOME -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/admin.css">
+</head>
+
+<body class="admin-body">
+
+    <!-- =================================
+         BARRA LATERAL
+    ================================== -->
+
+    <aside class="sidebar">
+
+        <div class="sidebar-header">
+            <h3>NG Studio Admin</h3>
+            <span>Painel de Gestão</span>
+        </div>
+
+        <ul class="sidebar-menu">
+
+            <li>
+                <a href="#" id="menu-portfolio" class="active">
+                    <i class="fas fa-briefcase"></i>
+                    Portfólio
+                </a>
+            </li>
+
+            <li>
+                <a href="#" id="menu-sobre">
+                    <i class="fas fa-user-edit"></i>
+                    Página Sobre
+                </a>
+            </li>
+
+            <li>
+                <a href="#" id="menu-competencias">
+                    <i class="fas fa-star"></i>
+                    Competências
+                </a>
+            </li>
+
+            <li>
+                <a href="#" id="menu-mensagens">
+                    <i class="fas fa-envelope"></i>
+                    Mensagens
+                </a>
+            </li>
+
+            <li>
+                <a href="#" id="menu-config">
+                    <i class="fas fa-cog"></i>
+                    Configurações
+                </a>
+            </li>
+
+            <!-- Os menus Perfil, Marca, Início,
+                 Serviços e Redes Sociais são
+                 acrescentados pelo admin.js. -->
+
+        </ul>
+
+        <div class="sidebar-footer">
+
+            <button class="btn-logout" id="btn-logout" type="button">
+                <i class="fas fa-sign-out-alt"></i>
+                Terminar Sessão
+            </button>
+
+        </div>
+
+    </aside>
+
+
+    <!-- =================================
+         CONTEÚDO PRINCIPAL
+    ================================== -->
+
+    <main class="main-content">
+
+        <!-- TOPO -->
+
+        <header class="topbar">
+
+            <h2>Painel de Controlo</h2>
+
+            <div class="user-profile">
+
+                <span>Administrador</span>
+
+                <img
+                    src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=150&auto=format&fit=crop"
+                    alt="Administrador"
+                >
+
+            </div>
+
+        </header>
+
+
+        <div class="content-area">
+
+
+            <!-- =================================
+                 1. GESTÃO DO PORTFÓLIO
+            ================================== -->
+
+            <section
+                class="admin-section"
+                id="seccao-portfolio"
+                style="display:block;"
+            >
+
+                <div class="admin-section-header">
+
+                    <h3>Gestão do Portfólio</h3>
+
+                    <button
+                        id="btn-abrir-form"
+                        class="btn-primary"
+                        type="button"
+                    >
+
+                        <i class="fas fa-plus"></i>
+                        Adicionar Trabalho
+
+                    </button>
+
+                </div>
+
+
+                <!-- FORMULÁRIO DO PORTFÓLIO -->
+
+                <div
+                    id="form-container"
+                    style="
+                        display:none;
+                        background:#f9f9f9;
+                        padding:20px;
+                        border-radius:8px;
+                        margin-bottom:20px;
+                        border-left:4px solid var(--gold);
+                    "
+                >
+
+                    <form id="form-projeto">
+
+                        <div class="form-row">
+
+                            <div class="input-group">
+
+                                <label for="titulo">
+                                    Título do Projeto
+                                </label>
+
+                                <input
+                                    type="text"
+                                    id="titulo"
+                                    required
+                                    placeholder="Ex.: Design de Logótipo"
+                                >
+
+                            </div>
+
+
+                            <div class="input-group">
+
+                                <label for="categoria">
+                                    Categoria
+                                </label>
+
+                                <select id="categoria" required>
+
+                                    <option value="Design Gráfico">
+                                        Design Gráfico
+                                    </option>
+
+                                    <option value="Edição de Vídeo">
+                                        Edição de Vídeo
+                                    </option>
+
+                                    <option value="Web Design">
+                                        Web Design
+                                    </option>
+
+                                    <option value="Redes Sociais">
+                                        Redes Sociais
+                                    </option>
+
+                                    <option value="Documentos">
+                                        Documentos
+                                    </option>
+
+                                </select>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="input-group">
+
+                            <label for="imagem_file">
+                                Imagem de Capa
+                            </label>
+
+                            <input
+                                type="file"
+                                id="imagem_file"
+                                accept="image/*"
+                            >
+
+                        </div>
+
+
+                        <div class="input-group">
+
+                            <label for="descricao">
+                                Descrição Curta
+                            </label>
+
+                            <textarea
+                                id="descricao"
+                                rows="3"
+                                placeholder="Descreve o projeto..."
+                            ></textarea>
+
+                        </div>
+
+
+                        <button type="submit" class="btn-primary">
+
+                            <i class="fas fa-save"></i>
+                            Guardar Trabalho
+
+                        </button>
+
+
+                        <button
+                            type="button"
+                            id="btn-cancelar"
+                            class="btn-secondary"
+                        >
+
+                            Cancelar
+
+                        </button>
+
+                    </form>
+
+                </div>
+
+
+                <!-- TABELA DE PROJETOS -->
+
+                <div class="table-responsive">
+
+                    <table class="admin-table">
+
+                        <thead>
+
+                            <tr>
+                                <th>Imagem</th>
+                                <th>Título</th>
+                                <th>Categoria</th>
+                                <th>Ações</th>
+                            </tr>
+
+                        </thead>
+
+
+                        <tbody id="lista-projetos">
+
+                            <tr>
+                                <td colspan="4" style="text-align:center;">
+                                    A carregar...
+                                </td>
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </section>
+
+
+
+            <!-- =================================
+                 2. PÁGINA SOBRE MIM
+            ================================== -->
+
+            <section
+                class="admin-section"
+                id="seccao-sobre"
+                style="display:none;"
+            >
+
+                <h3>Editar Página Sobre Mim</h3>
+
+                <p style="color:#777; margin-bottom:20px;">
+
+                    Altera os textos da tua página de apresentação.
+
+                </p>
+
+
+                <form id="form-sobre" style="max-width:800px;">
+
+                    <div class="input-group">
+
+                        <label for="s_hero_titulo">
+                            Título Principal
+                        </label>
+
+                        <input
+                            type="text"
+                            id="s_hero_titulo"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="input-group">
+
+                        <label for="s_hero_sub">
+                            Subtítulo
+                        </label>
+
+                        <textarea
+                            id="s_hero_sub"
+                            rows="2"
+                            required
+                        ></textarea>
+
+                    </div>
+
+
+                    <div class="input-group">
+
+                        <label for="s_essencia">
+                            Texto da Essência
+                        </label>
+
+                        <textarea
+                            id="s_essencia"
+                            rows="3"
+                            required
+                        ></textarea>
+
+                    </div>
+
+
+                    <div class="form-row">
+
+                        <div class="input-group">
+
+                            <label for="s_missao">
+                                Missão
+                            </label>
+
+                            <input
+                                type="text"
+                                id="s_missao"
+                                required
+                            >
+
+                        </div>
+
+
+                        <div class="input-group">
+
+                            <label for="s_visao">
+                                Visão
+                            </label>
+
+                            <input
+                                type="text"
+                                id="s_visao"
+                                required
+                            >
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="input-group">
+
+                        <label for="s_valores">
+                            Valores
+                        </label>
+
+                        <input
+                            type="text"
+                            id="s_valores"
+                            required
+                        >
+
+                    </div>
+
+
+                    <button type="submit" class="btn-primary">
+
+                        <i class="fas fa-save"></i>
+                        Guardar Alterações
+
+                    </button>
+
+                </form>
+
+            </section>
+
+
+
+            <!-- =================================
+                 3. GESTÃO DE COMPETÊNCIAS
+            ================================== -->
+
+            <section
+                class="admin-section"
+                id="seccao-competencias"
+                style="display:none;"
+            >
+
+                <div class="admin-section-header">
+
+                    <div>
+
+                        <h3>Gestão de Competências</h3>
+
+                        <p style="color:#777; margin-top:5px;">
+
+                            Adiciona, edita, organiza e apresenta
+                            as tuas competências profissionais.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!--
+                    IMPORTANTE:
+                    O admin.js coloca aqui o formulário de competências,
+                    a lista de competências e a gestão dos exemplos.
+
+                    Não remover esta div nem alterar a classe.
+                -->
+
+                <div class="ng-dynamic-content">
+
+                    <p class="ng-empty">
+                        A carregar gestão de competências...
+                    </p>
+
+                </div>
+
+            </section>
+
+
+
+            <!-- =================================
+                 4. MENSAGENS RECEBIDAS
+            ================================== -->
+
+            <section
+                class="admin-section"
+                id="seccao-mensagens"
+                style="display:none;"
+            >
+
+                <h3>Mensagens Recebidas</h3>
+
+                <div id="lista-mensagens">
+
+                    <p>A carregar...</p>
+
+                </div>
+
+            </section>
+
+
+
+            <!-- =================================
+                 5. CONFIGURAÇÕES GLOBAIS
+            ================================== -->
+
+            <section
+                class="admin-section"
+                id="seccao-config"
+                style="display:none;"
+            >
+
+                <h3>Configurações Globais do Site</h3>
+
+                <p style="color:#777; margin-bottom:20px;">
+
+                    Altera os teus contactos e localizações.
+
+                </p>
+
+
+                <form id="form-config" style="max-width:800px;">
+
+                    <div class="form-row">
+
+                        <div class="input-group">
+
+                            <label for="c_whatsapp">
+                                Número de WhatsApp
+                            </label>
+
+                            <input
+                                type="text"
+                                id="c_whatsapp"
+                                required
+                                placeholder="Ex.: 2399944660"
+                            >
+
+                        </div>
+
+
+                        <div class="input-group">
+
+                            <label for="c_email">
+                                E-mail de Contacto
+                            </label>
+
+                            <input
+                                type="email"
+                                id="c_email"
+                                required
+                                placeholder="seu@email.com"
+                            >
+
+                        </div>
+
+                    </div>
+
+
+                    <h4 style="
+                        margin-top:20px;
+                        margin-bottom:10px;
+                        color:var(--bg-dark);
+                        border-top:1px solid #eee;
+                        padding-top:20px;
+                    ">
+
+                        Localizações
+
+                    </h4>
+
+
+                    <div class="form-row">
+
+                        <div class="input-group">
+
+                            <label for="c_loc1">
+                                Localização 1
+                            </label>
+
+                            <input
+                                type="text"
+                                id="c_loc1"
+                                placeholder="Ex.: São Tomé e Príncipe"
+                            >
+
+                        </div>
+
+
+                        <div class="input-group">
+
+                            <label for="c_loc2">
+                                Localização 2
+                            </label>
+
+                            <input
+                                type="text"
+                                id="c_loc2"
+                                placeholder="Ex.: Luanda, Angola"
+                            >
+
+                        </div>
+
+                    </div>
+
+
+                    <button type="submit" class="btn-primary">
+
+                        <i class="fas fa-save"></i>
+                        Guardar Configurações
+
+                    </button>
+
+                </form>
+
+            </section>
+
+
+            <!--
+                As secções Perfil, Marca, Página Inicial,
+                Serviços e Redes Sociais são criadas pelo admin.js.
+            -->
+
+        </div>
+
+
+        <!-- =================================
+             RODAPÉ
+        ================================== -->
+
+        <footer class="admin-footer-name">
+
+            <h1
+                class="highlight-name"
+                style="font-size:3.5rem;"
+            >
+
+                Pacheco Gonçalves
+
+            </h1>
+
+            <p>
+                NG Studio — Transformando ideias em realidade!
+            </p>
+
+        </footer>
+
+    </main>
+
+
+    <!-- =================================
+         SCRIPTS
+    ================================== -->
+    
+<script src="js/auth.js"></script>
+<script src="js/admin.js"></script>
+<script src="js/portfolio-admin.js"></script>
+
+</body>
+</html>

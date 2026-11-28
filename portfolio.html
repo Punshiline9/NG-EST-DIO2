@@ -1,0 +1,944 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#180900">
+
+    <meta name="description" content="Explore os projetos de Pacheco Gonçalves: design gráfico, desenvolvimento web, documentos, planilhas e multimédia.">
+
+    <title>Portfólio | NG Studio</title>
+
+
+    <!-- FONTES -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+
+    <!-- FONT AWESOME -->
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+
+    <!-- CSS GLOBAL -->
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+
+    <!-- CSS DO PORTFÓLIO -->
+
+    <link rel="stylesheet" href="css/portfolio.css">
+
+</head>
+
+
+<body class="portfolio-page">
+
+
+    <!-- =================================================
+         CABEÇALHO
+    ================================================== -->
+
+    <header class="header">
+
+        <div class="logo">
+
+            <img
+                src="assets/logos/logo.png"
+                alt="Logótipo NG Studio"
+                class="logo-img"
+                data-ng-brand-logo
+                onerror="this.style.display='none'"
+            >
+
+            <div class="logo-text">
+
+                <span
+                    class="highlight-brand"
+                    data-ng-brand-name
+                >
+                    NG Studio
+                </span>
+
+            </div>
+
+        </div>
+
+
+        <!-- MENU MOBILE -->
+
+        <div class="menu-toggle" id="mobile-menu">
+
+            <i class="fas fa-bars"></i>
+
+        </div>
+
+
+        <!-- NAVEGAÇÃO -->
+
+        <nav class="navbar">
+
+            <ul class="nav-links" id="nav-links">
+
+                <li>
+                    <a href="index.html">
+                        <i class="fas fa-home"></i>
+                        Início
+                    </a>
+                </li>
+
+                <li>
+                    <a href="sobre.html">
+                        Sobre Mim
+                    </a>
+                </li>
+
+                <li>
+                    <a href="servicos.html">
+                        Serviços
+                    </a>
+                </li>
+
+                <li>
+                    <a href="portfolio.html" class="active">
+                        Portfólio
+                    </a>
+                </li>
+
+                <li>
+                    <a href="competencias.html">
+                        Competências
+                    </a>
+                </li>
+
+                <li>
+                    <a href="contacto.html">
+                        Contacto
+                    </a>
+                </li>
+
+            </ul>
+
+        </nav>
+
+
+        <!-- REDES SOCIAIS -->
+
+        <div class="header-social">
+
+            <a
+                href="#"
+                id="theme-toggle"
+                title="Alternar modo"
+                aria-label="Alternar modo claro e escuro"
+            >
+                <i class="fas fa-moon"></i>
+            </a>
+
+
+            <a href="#" aria-label="LinkedIn">
+                <i class="fab fa-linkedin-in"></i>
+            </a>
+
+
+            <a href="#" aria-label="YouTube">
+                <i class="fab fa-youtube"></i>
+            </a>
+
+
+            <a href="#" aria-label="GitHub">
+                <i class="fab fa-github"></i>
+            </a>
+
+        </div>
+
+    </header>
+
+
+
+    <!-- =================================================
+         HERO DO PORTFÓLIO
+    ================================================== -->
+
+    <section class="portfolio-hero">
+
+        <div class="portfolio-hero-glow portfolio-glow-one"></div>
+
+        <div class="portfolio-hero-glow portfolio-glow-two"></div>
+
+
+        <div class="portfolio-hero-content">
+
+            <span class="portfolio-eyebrow">
+
+                <i class="fas fa-gem"></i>
+
+                GALERIA DE TRABALHOS
+
+            </span>
+
+
+            <h1>
+
+                Projetos que
+                <span>transformam</span>
+                ideias.
+
+            </h1>
+
+
+            <p>
+
+                Uma seleção dos meus trabalhos em design,
+                tecnologia, criação digital, documentos
+                profissionais e multimédia.
+
+            </p>
+
+
+            <a
+                href="#portfolio-projects"
+                class="portfolio-hero-button"
+            >
+
+                Explorar projetos
+
+                <i class="fas fa-arrow-down"></i>
+
+            </a>
+
+
+            <div class="portfolio-hero-decoration">
+
+                <span></span>
+                <span></span>
+                <span></span>
+
+            </div>
+
+        </div>
+
+
+        <div class="portfolio-hero-bottom">
+
+            <span>CRIATIVIDADE</span>
+
+            <span class="portfolio-hero-line"></span>
+
+            <span>TECNOLOGIA</span>
+
+            <span class="portfolio-hero-line"></span>
+
+            <span>QUALIDADE</span>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =================================================
+         SECÇÃO PRINCIPAL DO PORTFÓLIO
+    ================================================== -->
+
+    <main>
+
+        <section
+            class="portfolio-section"
+            id="portfolio-projects"
+        >
+
+
+            <!-- TÍTULO -->
+
+            <div class="portfolio-section-heading">
+
+                <span class="portfolio-section-label">
+
+                    <i class="fas fa-folder-open"></i>
+
+                    MEUS PROJETOS
+
+                </span>
+
+
+                <h2>
+
+                    Trabalhos em
+                    <strong>Destaque</strong>
+
+                </h2>
+
+
+                <p>
+
+                    Descubra alguns dos projetos que desenvolvi.
+                    Cada trabalho representa uma experiência,
+                    uma ideia e uma solução.
+
+                </p>
+
+            </div>
+
+
+
+            <!-- =================================================
+                 FILTROS
+            ================================================== -->
+
+            <div
+                class="portfolio-filters"
+                id="filtros"
+                aria-label="Filtrar projetos"
+            >
+
+                <button
+                    type="button"
+                    class="portfolio-filter active"
+                    data-filter="all"
+                    aria-pressed="true"
+                >
+
+                    <i class="fas fa-th-large"></i>
+
+                    Todos
+
+                </button>
+
+
+                <button
+                    type="button"
+                    class="portfolio-filter"
+                    data-filter="Design Gráfico"
+                    aria-pressed="false"
+                >
+
+                    <i class="fas fa-palette"></i>
+
+                    Design
+
+                </button>
+
+
+                <button
+                    type="button"
+                    class="portfolio-filter"
+                    data-filter="Edição de Vídeo"
+                    aria-pressed="false"
+                >
+
+                    <i class="fas fa-video"></i>
+
+                    Vídeos
+
+                </button>
+
+
+                <button
+                    type="button"
+                    class="portfolio-filter"
+                    data-filter="Web Design"
+                    aria-pressed="false"
+                >
+
+                    <i class="fas fa-code"></i>
+
+                    Web Design
+
+                </button>
+
+
+                <button
+                    type="button"
+                    class="portfolio-filter"
+                    data-filter="Redes Sociais"
+                    aria-pressed="false"
+                >
+
+                    <i class="fas fa-share-alt"></i>
+
+                    Redes Sociais
+
+                </button>
+
+
+                <button
+                    type="button"
+                    class="portfolio-filter"
+                    data-filter="Documentos"
+                    aria-pressed="false"
+                >
+
+                    <i class="fas fa-file-alt"></i>
+
+                    Documentos
+
+                </button>
+
+
+                <button
+                    type="button"
+                    class="portfolio-filter"
+                    data-filter="Planilhas"
+                    aria-pressed="false"
+                >
+
+                    <i class="fas fa-file-excel"></i>
+
+                    Planilhas
+
+                </button>
+
+            </div>
+
+
+
+            <!-- =================================================
+                 INFORMAÇÕES DO CARROSSEL
+            ================================================== -->
+
+            <div class="portfolio-carousel-header">
+
+                <div class="portfolio-carousel-caption">
+
+                    <span class="portfolio-live-indicator"></span>
+
+                    <span>
+                        GALERIA DINÂMICA
+                    </span>
+
+                </div>
+
+
+                <div class="portfolio-carousel-status">
+
+                    <span id="portfolio-visible-count">
+                        0 projetos
+                    </span>
+
+                    <span class="portfolio-status-divider">/</span>
+
+                    <span id="portfolio-category-label">
+                        Todas as categorias
+                    </span>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- =================================================
+                 CARROSSEL
+            ================================================== -->
+
+            <div
+                class="portfolio-carousel"
+                id="portfolio-carousel"
+            >
+
+
+                <!-- SETA ANTERIOR -->
+
+                <button
+                    type="button"
+                    class="portfolio-arrow portfolio-arrow-prev"
+                    id="portfolio-prev"
+                    aria-label="Projetos anteriores"
+                    disabled
+                >
+
+                    <i class="fas fa-chevron-left"></i>
+
+                </button>
+
+
+
+                <!-- ÁREA VISÍVEL -->
+
+                <div
+                    class="portfolio-carousel-viewport"
+                    id="portfolio-viewport"
+                >
+
+                    <div
+                        class="portfolio-carousel-track"
+                        id="portfolio-track"
+                        aria-live="polite"
+                    >
+
+                        <div class="portfolio-loading">
+
+                            <div class="portfolio-loading-icon">
+
+                                <i class="fas fa-gem"></i>
+
+                            </div>
+
+                            <h3>
+                                A preparar os projetos...
+                            </h3>
+
+                            <p>
+                                Estamos a organizar a galeria NG Studio.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- SETA SEGUINTE -->
+
+                <button
+                    type="button"
+                    class="portfolio-arrow portfolio-arrow-next"
+                    id="portfolio-next"
+                    aria-label="Projetos seguintes"
+                    disabled
+                >
+
+                    <i class="fas fa-chevron-right"></i>
+
+                </button>
+
+
+            </div>
+
+
+
+            <!-- =================================================
+                 NAVEGAÇÃO INFERIOR
+            ================================================== -->
+
+            <div class="portfolio-carousel-footer">
+
+                <div class="portfolio-carousel-indicators">
+
+                    <span
+                        id="portfolio-current-position"
+                        class="portfolio-current-position"
+                    >
+                        01
+                    </span>
+
+
+                    <span class="portfolio-indicator-line"></span>
+
+
+                    <span id="portfolio-total-position">
+                        00
+                    </span>
+
+                </div>
+
+
+                <p>
+
+                    <i class="fas fa-random"></i>
+
+                    Projetos apresentados em sequência aleatória
+
+                </p>
+
+            </div>
+
+
+
+            <!-- ESTADO VAZIO -->
+
+            <div
+                id="portfolio-empty"
+                class="portfolio-empty"
+                hidden
+            >
+
+                <div class="portfolio-empty-icon">
+
+                    <i class="fas fa-folder-open"></i>
+
+                </div>
+
+
+                <h3>
+                    Ainda não existem projetos nesta categoria.
+                </h3>
+
+
+                <p>
+
+                    Os novos trabalhos serão apresentados
+                    aqui assim que forem adicionados.
+
+                </p>
+
+            </div>
+
+
+        </section>
+
+
+
+        <!-- =================================================
+             PROCESSO DE TRABALHO
+        ================================================== -->
+
+        <section class="portfolio-process">
+
+            <div class="portfolio-process-heading">
+
+                <span>DO CONCEITO À REALIDADE</span>
+
+                <h2>
+                    Como desenvolvo os meus projetos
+                </h2>
+
+            </div>
+
+
+            <div class="portfolio-process-grid">
+
+
+                <article class="portfolio-process-card">
+
+                    <div class="portfolio-process-number">
+                        01
+                    </div>
+
+                    <div class="portfolio-process-icon">
+
+                        <i class="fab fa-whatsapp"></i>
+
+                    </div>
+
+                    <h3>Briefing</h3>
+
+                    <p>
+                        Conversamos sobre a ideia e os objetivos.
+                    </p>
+
+                </article>
+
+
+
+                <article class="portfolio-process-card">
+
+                    <div class="portfolio-process-number">
+                        02
+                    </div>
+
+                    <div class="portfolio-process-icon">
+
+                        <i class="fas fa-file-signature"></i>
+
+                    </div>
+
+                    <h3>Planeamento</h3>
+
+                    <p>
+                        Definimos a melhor solução para o projeto.
+                    </p>
+
+                </article>
+
+
+
+                <article class="portfolio-process-card">
+
+                    <div class="portfolio-process-number">
+                        03
+                    </div>
+
+                    <div class="portfolio-process-icon">
+
+                        <i class="fas fa-laptop-code"></i>
+
+                    </div>
+
+                    <h3>Produção</h3>
+
+                    <p>
+                        Desenvolvo, testo e aperfeiçoo o trabalho.
+                    </p>
+
+                </article>
+
+
+
+                <article class="portfolio-process-card">
+
+                    <div class="portfolio-process-number">
+                        04
+                    </div>
+
+                    <div class="portfolio-process-icon">
+
+                        <i class="fas fa-check-circle"></i>
+
+                    </div>
+
+                    <h3>Entrega</h3>
+
+                    <p>
+                        Apresento o resultado final do projeto.
+                    </p>
+
+                </article>
+
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             CHAMADA FINAL
+        ================================================== -->
+
+        <section class="portfolio-cta">
+
+            <div class="portfolio-cta-glow"></div>
+
+
+            <div class="portfolio-cta-content">
+
+                <span>
+                    VAMOS CRIAR ALGO EXTRAORDINÁRIO?
+                </span>
+
+
+                <h2>
+
+                    O próximo projeto
+                    pode ser o teu.
+
+                </h2>
+
+
+                <p>
+
+                    Tens uma ideia? Vamos conversar
+                    e transformá-la num projeto profissional.
+
+                </p>
+
+
+                <a
+                    href="https://wa.me/2399944660"
+                    class="portfolio-cta-button"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+
+                    <i class="fab fa-whatsapp"></i>
+
+                    Falar comigo
+
+                    <i class="fas fa-arrow-right"></i>
+
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+
+    <!-- =================================================
+         VISUALIZADOR DE TRABALHOS
+         Imagem | Vídeo | PDF | Áudio | Documentos
+    ================================================== -->
+
+    <div
+        class="portfolio-viewer"
+        id="portfolio-viewer"
+        hidden
+        aria-hidden="true"
+    >
+
+        <div
+            class="portfolio-viewer-window"
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="portfolio-viewer-title"
+        >
+
+
+            <!-- CABEÇALHO DO VISUALIZADOR -->
+
+            <header class="portfolio-viewer-header">
+
+                <div>
+
+                    <span>
+                        NG STUDIO
+                    </span>
+
+                    <h2 id="portfolio-viewer-title">
+                        Visualização do projeto
+                    </h2>
+
+                </div>
+
+
+                <button
+                    type="button"
+                    id="portfolio-viewer-close"
+                    class="portfolio-viewer-close"
+                    aria-label="Fechar projeto"
+                >
+
+                    <i class="fas fa-times"></i>
+
+                </button>
+
+            </header>
+
+
+
+            <!-- CONTEÚDO MULTIMÉDIA -->
+
+            <div
+                class="portfolio-viewer-content"
+                id="portfolio-viewer-content"
+            >
+
+            </div>
+
+
+
+            <!-- INFORMAÇÕES -->
+
+            <footer class="portfolio-viewer-footer">
+
+                <div>
+
+                    <span id="portfolio-viewer-category">
+                        Categoria
+                    </span>
+
+                    <p id="portfolio-viewer-description">
+                        Descrição do trabalho
+                    </p>
+
+                </div>
+
+            </footer>
+
+
+        </div>
+
+    </div>
+
+
+
+    <!-- =================================================
+         RODAPÉ
+    ================================================== -->
+
+    <footer class="footer">
+
+        <div class="footer-content">
+
+            <div class="footer-icons">
+
+                <div class="f-icon">
+
+                    <i class="fas fa-gem"></i>
+
+                    Qualidade
+
+                </div>
+
+
+                <div class="f-icon">
+
+                    <i class="fas fa-handshake"></i>
+
+                    Criatividade
+
+                </div>
+
+
+                <div class="f-icon">
+
+                    <i class="fas fa-check-circle"></i>
+
+                    Compromisso
+
+                </div>
+
+            </div>
+
+
+            <div class="footer-text">
+
+                <span
+                    class="highlight-name"
+                    data-ng-profile-name
+                    style="font-size:1.8rem;"
+                >
+
+                    Pacheco Gonçalves
+
+                </span>
+
+                —
+
+                <span data-ng-profile-footer>
+                    Transformando ideias em realidade!
+                </span>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+
+    <!-- =================================================
+         WHATSAPP FLUTUANTE
+    ================================================== -->
+
+    <a
+        href="https://wa.me/2399944660"
+        class="whatsapp-float"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Falar no WhatsApp"
+    >
+
+        <i class="fab fa-whatsapp"></i>
+
+        <span>
+            Falar no WhatsApp
+        </span>
+
+    </a>
+
+
+
+    <!-- =================================================
+         JAVASCRIPT
+    ================================================== -->
+
+    <script src="js/main.js"></script>
+
+    <script src="js/portfolio.js"></script>
+
+
+</body>
+</html>

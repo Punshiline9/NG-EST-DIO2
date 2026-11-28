@@ -1,0 +1,543 @@
+
+/* =========================================
+   NG STUDIO — PÁGINA SOBRE MIM
+   Identidade: Castanho, Dourado e Creme
+========================================= */
+
+:root {
+    --sobre-dark: #24140e;
+    --sobre-brown: #3b2115;
+    --sobre-gold: #c49a50;
+    --sobre-gold-light: #e4c783;
+    --sobre-cream: #f8f2e8;
+    --sobre-text: #30231c;
+    --sobre-muted: #817367;
+}
+
+/* BASE */
+
+body {
+    overflow-x: hidden;
+}
+
+.sobre-hero {
+    position: relative;
+    min-height: 650px;
+    padding: 100px 7% 130px;
+    display: flex;
+    align-items: center;
+    background:
+        radial-gradient(circle at 85% 25%, rgba(196,154,80,.13), transparent 35%),
+        linear-gradient(135deg, #24140e, #3b2115);
+    overflow: hidden;
+}
+
+.sobre-hero .hero-container {
+    width: 100%;
+    max-width: 1250px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1.15fr .85fr;
+    align-items: center;
+    gap: 70px;
+    position: relative;
+    z-index: 2;
+}
+
+.sobre-hero .hero-content {
+    max-width: 680px;
+}
+
+.sobre-hero .badge-gold {
+    display: inline-block;
+    padding: 9px 18px;
+    border: 1px solid rgba(228,199,131,.5);
+    border-radius: 30px;
+    color: var(--sobre-gold-light);
+    font-size: .76rem;
+    font-weight: 600;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+    background: rgba(255,255,255,.04);
+}
+
+.sobre-hero .hero-title {
+    color: #fff;
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+}
+
+.highlight-name {
+    color: var(--sobre-gold-light);
+}
+
+.sobre-hero .hero-desc {
+    max-width: 620px;
+    color: #e0d5ca !important;
+    line-height: 1.9;
+    font-size: 1rem;
+}
+
+/* BOTÃO WHATSAPP */
+
+.btn-whatsapp-hero {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 15px 24px;
+    border-radius: 7px;
+    background: var(--sobre-gold);
+    color: #24140e;
+    font-weight: 600;
+    text-decoration: none;
+    transition: .3s ease;
+    box-shadow: 0 8px 25px rgba(0,0,0,.2);
+}
+
+.btn-whatsapp-hero:hover {
+    background: var(--sobre-gold-light);
+    transform: translateY(-4px);
+    box-shadow: 0 12px 30px rgba(196,154,80,.25);
+}
+
+.btn-whatsapp-hero i:first-child {
+    font-size: 1.3rem;
+}
+
+/* FOTOGRAFIA */
+
+.sobre-img-wrapper {
+    position: relative;
+    width: 100%;
+    max-width: 390px;
+    aspect-ratio: 1 / 1;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.sobre-img-wrapper img {
+    position: relative;
+    z-index: 2;
+    width: 82%;
+    height: 82%;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 7px solid rgba(255,255,255,.1);
+    box-shadow: 0 20px 60px rgba(0,0,0,.4);
+}
+
+.gold-ring {
+    position: absolute;
+    inset: 0;
+    border: 2px solid var(--sobre-gold);
+    border-radius: 50%;
+    transform: rotate(-15deg);
+}
+
+.gold-ring::before {
+    content: "";
+    position: absolute;
+    width: 22px;
+    height: 22px;
+    background: var(--sobre-gold-light);
+    border-radius: 50%;
+    top: 12%;
+    right: 12%;
+    box-shadow: 0 0 20px var(--sobre-gold);
+}
+
+/* ONDA INFERIOR */
+
+.wave-divider {
+    position: absolute;
+    bottom: -1px;
+    left: 0;
+    width: 100%;
+    height: 100px;
+    line-height: 0;
+    z-index: 3;
+}
+
+.wave-divider svg {
+    width: 100%;
+    height: 100%;
+}
+
+.wave-fill-cream {
+    fill: var(--sobre-cream);
+}
+
+/* ESSÊNCIA */
+
+.essencia-section {
+    padding: 80px 7% 110px;
+    background: var(--sobre-cream);
+}
+
+.container-flex {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: .9fr 1.1fr;
+    gap: 55px;
+    align-items: center;
+}
+
+.essencia-card-dark {
+    position: relative;
+    padding: 45px 38px;
+    min-height: 290px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    border-radius: 15px;
+    background: linear-gradient(145deg, #24140e, #493020);
+    box-shadow: 0 15px 40px rgba(36,20,14,.15);
+    overflow: hidden;
+}
+
+.essencia-card-dark::after {
+    content: "";
+    position: absolute;
+    width: 180px;
+    height: 180px;
+    border: 1px solid rgba(196,154,80,.2);
+    border-radius: 50%;
+    right: -65px;
+    bottom: -75px;
+}
+
+.essencia-card-dark h2 {
+    position: relative;
+    z-index: 1;
+    margin: 0 0 20px;
+    color: #fff;
+    font-family: 'Playfair Display', serif;
+    font-size: 2rem;
+    line-height: 1.4;
+}
+
+.highlight-brand {
+    color: var(--sobre-gold-light);
+}
+
+.essencia-card-dark p {
+    position: relative;
+    z-index: 1;
+    color: #e1d5c9;
+    font-size: .95rem;
+    line-height: 1.9;
+    margin: 0;
+}
+
+/* MISSÃO, VISÃO E VALORES */
+
+.essencia-pilares {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.pilar-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    padding: 23px 25px;
+    border: 1px solid rgba(196,154,80,.2);
+    border-radius: 12px;
+    background: #fffdf9;
+    transition: .3s ease;
+}
+
+.pilar-card:hover {
+    transform: translateX(7px);
+    border-color: var(--sobre-gold);
+    box-shadow: 0 10px 25px rgba(36,20,14,.07);
+}
+
+.pilar-card > i {
+    flex-shrink: 0;
+    width: 48px;
+    height: 48px;
+    display: grid;
+    place-items: center;
+    border-radius: 12px;
+    background: #f5ead5;
+    color: #a77b32;
+    font-size: 1.25rem;
+}
+
+.pilar-card h3 {
+    margin: 0 0 8px;
+    color: var(--sobre-brown);
+    font-family: 'Playfair Display', serif;
+    font-size: 1.2rem;
+}
+
+.pilar-card p {
+    margin: 0;
+    color: var(--sobre-muted);
+    font-size: .88rem;
+    line-height: 1.8;
+}
+
+/* RODAPÉ */
+
+.footer {
+    background: var(--sobre-dark);
+}
+
+.footer-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 45px 7%;
+    text-align: center;
+}
+
+.footer-icons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 35px;
+    margin-bottom: 30px;
+}
+
+.f-icon {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #e6d9c9;
+    font-size: .9rem;
+}
+
+.f-icon i {
+    color: var(--sobre-gold);
+    font-size: 1.1rem;
+}
+
+.footer-text {
+    color: #d5c7b8;
+    line-height: 1.8;
+}
+
+/* WHATSAPP FLUTUANTE */
+
+.whatsapp-float {
+    position: fixed;
+    right: 25px;
+    bottom: 25px;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 14px 20px;
+    border-radius: 40px;
+    background: #25d366;
+    color: #fff;
+    text-decoration: none;
+    font-size: .9rem;
+    font-weight: 600;
+    box-shadow: 0 8px 25px rgba(0,0,0,.2);
+    transition: .3s ease;
+}
+
+.whatsapp-float:hover {
+    transform: translateY(-5px);
+    background: #1ebe5d;
+}
+
+.whatsapp-float i {
+    font-size: 1.35rem;
+}
+
+/* ANIMAÇÕES */
+
+@keyframes sobreFadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.sobre-hero .hero-content {
+    animation: sobreFadeUp .8s ease both;
+}
+
+.sobre-img-wrapper {
+    animation: sobreFadeUp 1s ease both;
+}
+
+/* TABLETS */
+
+@media (max-width: 992px) {
+    .sobre-hero {
+        padding: 90px 5% 120px;
+    }
+
+    .sobre-hero .hero-container {
+        gap: 35px;
+        grid-template-columns: 1fr .8fr;
+    }
+
+    .sobre-hero .hero-title {
+        font-size: 2.8rem !important;
+    }
+
+    .sobre-img-wrapper {
+        max-width: 310px;
+    }
+
+    .container-flex {
+        gap: 30px;
+    }
+
+    .essencia-card-dark {
+        padding: 35px 28px;
+    }
+}
+
+/* TELEMÓVEIS */
+
+@media (max-width: 768px) {
+    .sobre-hero {
+        min-height: auto;
+        padding: 75px 6% 125px;
+        text-align: center;
+    }
+
+    .sobre-hero .hero-container {
+        display: flex;
+        flex-direction: column;
+        gap: 45px;
+    }
+
+    .sobre-hero .hero-content {
+        order: 1;
+    }
+
+    .sobre-img-wrapper {
+        order: 0;
+        max-width: 250px;
+    }
+
+    .sobre-hero .hero-title {
+        font-size: 2.35rem !important;
+    }
+
+    .sobre-hero .hero-desc {
+        margin-left: auto;
+        margin-right: auto;
+        font-size: .95rem !important;
+    }
+
+    .btn-whatsapp-hero {
+        font-size: .85rem;
+        padding: 14px 17px;
+    }
+
+    .wave-divider {
+        height: 65px;
+    }
+
+    .essencia-section {
+        padding: 55px 6% 75px;
+    }
+
+    .container-flex {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .essencia-card-dark {
+        min-height: auto;
+        padding: 35px 28px;
+    }
+
+    .essencia-card-dark h2 {
+        font-size: 1.7rem;
+    }
+
+    .pilar-card {
+        padding: 20px;
+    }
+
+    .footer-icons {
+        gap: 18px;
+    }
+
+    .footer-text {
+        font-size: .9rem;
+    }
+
+    .whatsapp-float {
+        right: 15px;
+        bottom: 15px;
+        padding: 13px 16px;
+    }
+}
+
+/* TELEMÓVEIS PEQUENOS */
+
+@media (max-width: 420px) {
+    .sobre-hero .hero-title {
+        font-size: 2rem !important;
+    }
+
+    .sobre-img-wrapper {
+        max-width: 210px;
+    }
+
+    .badge-gold {
+        font-size: .65rem !important;
+    }
+
+    .btn-whatsapp-hero {
+        gap: 8px;
+        font-size: .78rem;
+    }
+
+    .pilar-card {
+        gap: 13px;
+        padding: 17px 14px;
+    }
+
+    .pilar-card > i {
+        width: 42px;
+        height: 42px;
+        font-size: 1.1rem;
+    }
+
+    .whatsapp-float span {
+        display: none;
+    }
+
+    .whatsapp-float {
+        width: 52px;
+        height: 52px;
+        justify-content: center;
+        padding: 0;
+    }
+}
+
+/* ACESSIBILIDADE */
+
+@media (prefers-reduced-motion: reduce) {
+    .sobre-hero .hero-content,
+    .sobre-img-wrapper {
+        animation: none;
+    }
+
+    .pilar-card,
+    .btn-whatsapp-hero,
+    .whatsapp-float {
+        transition: none;
+    }
+}

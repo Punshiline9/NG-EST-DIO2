@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto | NG Studio</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/login.css"> <!-- Para o Pop-up -->
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo">
+            <img src="assets/logos/logo.png" alt="Logótipo NG Studio" class="logo-img" onerror="this.style.display='none'">
+            <div class="logo-text"><span class="highlight-brand">NG Studio</span></div>
+        </div>
+        <div class="menu-toggle" id="mobile-menu"><i class="fas fa-bars"></i></div>
+        <nav class="navbar">
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html"><i class="fas fa-home"></i> Início</a></li>
+                <li><a href="sobre.html">Sobre Mim</a></li>
+                <li><a href="servicos.html">Serviços</a></li>
+                <li><a href="portfolio.html">Portfólio</a></li>
+                <li><a href="competencias.html">Competências</a></li>
+                <li><a href="contacto.html" class="active">Contacto</a></li>
+            </ul>
+        </nav>
+        <div class="header-social">
+            <a href="#" id="theme-toggle" title="Alternar Modo" style="border: none; width: auto; font-size: 1.3rem; margin-right: 10px;"><i class="fas fa-moon"></i></a>
+            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+            <a href="#"><i class="fab fa-github"></i></a>
+        </div>
+    </header>
+
+    <section class="hero" style="padding-bottom: 120px; text-align: center;">
+        <div class="hero-container" style="flex-direction: column;">
+            <div class="hero-content" style="text-align: center; max-width: 800px;">
+                <span class="badge-gold">ESTAMOS AQUI PARA AJUDAR</span>
+                <h1 class="hero-title">Vamos <span class="highlight-name">Conversar</span></h1>
+                <p class="hero-desc">Tem um projeto em mente? Escolha a melhor forma de falar comigo.</p>
+            </div>
+        </div>
+        <div class="wave-divider">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+                <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V120H0V95.8C59.71,118.08,130.83,123.54,194.64,110.3,238.23,101.39,280.32,83,321.39,56.44Z" class="wave-fill-cream"></path>
+            </svg>
+        </div>
+    </section>
+
+    <section class="services-section bg-cream" style="padding-top: 0;">
+        <div class="contact-container">
+            
+            <!-- Lado Esquerdo - Interativo -->
+            <div class="contact-info">
+                <h3>Fale Comigo Diretamente</h3>
+                <p>Clique no botão abaixo para revelar as opções de contacto.</p>
+                
+                <!-- Botão Principal -->
+                <button id="btn-revelar-contactos" class="btn-primary-contacto">
+                    <i class="fas fa-comments"></i> Entrar em Contacto
+                </button>
+
+                <!-- Lista Oculta que será revelada -->
+                <div id="lista-contactos-dinamica" class="contact-options-hidden">
+                    <!-- O JS vai preencher isto -->
+                </div>
+            </div>
+
+            <!-- Lado Direito - Formulário -->
+            <div class="contact-form-container">
+                <form id="form-contacto">
+                    <div class="input-group">
+                        <label for="nome">O seu Nome *</label>
+                        <input type="text" id="nome" required placeholder="Como se chama?">
+                    </div>
+                    
+                    <div class="input-group">
+                        <label for="email">O seu E-mail *</label>
+                        <input type="email" id="email" required placeholder="Onde posso responder?">
+                    </div>
+
+                    <div class="input-group">
+                        <label for="assunto">Assunto</label>
+                        <input type="text" id="assunto" placeholder="Ex: Orçamento para Website">
+                    </div>
+
+                    <div class="input-group">
+                        <label for="mensagem">Mensagem *</label>
+                        <textarea id="mensagem" rows="4" required placeholder="Descreva o que precisa..."></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-submit-contact" id="btn-enviar">
+                        <i class="fas fa-paper-plane"></i> Enviar Mensagem
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-icons">
+                <div class="f-icon"><i class="fas fa-gem"></i> Qualidade</div>
+                <div class="f-icon"><i class="fas fa-handshake"></i> Criatividade</div>
+                <div class="f-icon"><i class="fas fa-check-circle"></i> Compromisso</div>
+            </div>
+            <div class="footer-text"><span class="highlight-name" style="font-size: 1.8rem;">Pacheco Gonçalves</span> — Transformando ideias em realidade!</div>
+        </div>
+    </footer>
+    
+    <a href="https://wa.me/2399944660" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i><span>Falar no WhatsApp</span>
+    </a>
+
+    <!-- POP-UP DE SUCESSO -->
+    <div id="custom-modal" class="modal-overlay">
+        <div class="modal-card success">
+            <div class="modal-icon"><i class="fas fa-check"></i></div>
+            <h3>Mensagem Enviada!</h3>
+            <p>Obrigado pelo seu contacto. Responderei o mais breve possível.</p>
+            <button id="modal-close" class="btn-login" style="margin-top: 20px;">Entendido</button>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+    <script src="js/contacto.js"></script>
+</body>
+</html>

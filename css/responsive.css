@@ -1,0 +1,103 @@
+/* =========================================
+   RESPONSIVIDADE GLOBAL (TELEMÓVEL E TABLET)
+   ========================================= */
+
+/* --- TABLETS (Até 1024px) --- */
+@media (max-width: 1024px) {
+    .hero-title { font-size: 3.5rem; }
+    .services-grid { grid-template-columns: repeat(2, 1fr); }
+    .portfolio-grid { grid-template-columns: repeat(2, 1fr); }
+    .testimonials-grid { grid-template-columns: repeat(2, 1fr); }
+    
+    .about-block { flex-direction: column; text-align: center; gap: 30px; }
+    .about-text h2 { justify-content: center; }
+    
+    .script-float { display: none; } /* Esconde a frase flutuante no tablet */
+    
+    .porque-grid { grid-template-columns: repeat(2, 1fr); }
+    .processo-container { flex-direction: column; }
+    .processo-arrow { transform: rotate(90deg); margin: 10px 0; }
+}
+
+/* --- TELEMÓVEIS (Até 768px) --- */
+@media (max-width: 768px) {
+    /* CABEÇALHO E MENU HAMBÚRGUER */
+    .header { padding: 15px 20px; }
+    .header-social { display: none; } /* Esconde redes sociais no topo */
+    
+    .menu-toggle {
+        display: block;
+        font-size: 1.8rem;
+        color: var(--gold);
+        cursor: pointer;
+        z-index: 1001;
+    }
+
+    .navbar {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background-color: var(--bg-dark);
+        display: none;
+        border-bottom: 2px solid var(--gold);
+        box-shadow: 0 10px 20px rgba(0,0,0,0.5);
+    }
+
+    .navbar.active { display: block; }
+
+    .nav-links {
+        flex-direction: column;
+        gap: 0;
+        padding: 10px 0;
+    }
+
+    .nav-links li { width: 100%; text-align: center; }
+    .nav-links a { display: block; padding: 15px; border-radius: 0; }
+    .nav-links a.active { border-radius: 0; }
+
+    /* SECÇÃO HERO */
+    .hero { padding: 50px 20px 80px; }
+    .hero-container { flex-direction: column; text-align: center; }
+    .hero::before { left: 50%; transform: translate(-50%, -50%); width: 100%; height: 100%; }
+    
+    .hero-title { font-size: 2.8rem; }
+    .hero-role { justify-content: center; font-size: 1rem; }
+    .hero-role::before, .hero-role::after { display: none; }
+    .hero-desc { font-size: 1.1rem; }
+    
+    .btn-whatsapp-hero { 
+        width: 100%; 
+        justify-content: center; 
+        font-size: 1rem; 
+        padding: 15px 20px; 
+    }
+
+    /* GRELHAS (Tudo numa coluna) */
+    .services-grid, 
+    .portfolio-grid, 
+    .testimonials-grid,
+    .porque-grid { 
+        grid-template-columns: 1fr; 
+    }
+    
+    .about-portfolio-section { padding: 60px 20px; }
+    .timeline-line { display: none; }
+    .timeline-item { margin-bottom: 30px; }
+    .gold-ring { width: 250px; height: 250px; }
+    .container-flex { flex-direction: column; }
+    
+    /* RODAPÉ */
+    .footer-content { flex-direction: column; text-align: center; }
+    .footer-icons { flex-direction: column; gap: 15px; }
+    
+    /* BOTÃO WHATSAPP REDONDO NO TELEMÓVEL */
+    .whatsapp-float { 
+        padding: 15px; 
+        border-radius: 50%; 
+        bottom: 20px; 
+        right: 20px; 
+        box-shadow: 0 5px 15px rgba(37, 211, 102, 0.5);
+    }
+    .whatsapp-float span { display: none; } /* Mostra apenas o ícone */
+}
